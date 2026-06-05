@@ -11,3 +11,7 @@ services:
     command: npm run dev
     networks:
       - tiktok_net
+networks:
+  tiktok_net:
+    name: tiktok_shared_network
+    driver: bridge      
