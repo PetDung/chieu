@@ -1,0 +1,685 @@
+﻿word,meaning,phonetic,example,tags
+wie,như thế nào,/viː/,"Wie heißt du?","GERMAN"
+ich,tôi,/ɪç/,"Ich bin Student.","GERMAN"
+seine,của anh ấy,/ˈzaɪ̯nə/,"Das ist seine Tasche.","GERMAN"
+dass,rằng,/das/,"Ich glaube, dass er kommt.","GERMAN"
+er,anh ấy,/eːɐ̯/,"Er ist mein Bruder.","GERMAN"
+war,đã là,/vaːɐ̯/,"Das Buch war gut.","GERMAN"
+für,cho,/fyːɐ̯/,"Das Geschenk ist für dich.","GERMAN"
+auf,trên,/aʊ̯f/,"Das Buch liegt auf dem Tisch.","GERMAN"
+sind,là (đang),/zɪnt/,"Wir sind glücklich.","GERMAN"
+mit,với,/mɪt/,"Ich spreche mit ihr.","GERMAN"
+sie,họ,/ziː/,"Sie kommen morgen.","GERMAN"
+sein,là,thuộc về,/zaɪ̯n/,"Das soll sein.","GERMAN"
+bei,tại,ở,/baɪ̯/,"Ich bin bei Freunden.","GERMAN"
+ein,một,/aɪ̯n/,"Ich habe ein Buch.","GERMAN"
+haben,có,/ˈhaːbn̩/,"Ich habe Hunger.","GERMAN"
+dies,này,/diːs/,"Dies ist mein Haus.","GERMAN"
+aus,từ,ra,/aʊ̯s/,"Ich komme aus Deutschland.","GERMAN"
+durch,bởi,qua,/dʊʁç/,"Der Zug fährt durch den Tunnel.","GERMAN"
+heiß,nóng,/haɪ̯s/,"Das Wasser ist heiß.","GERMAN"
+Wort,từ,/vɔʁt/,"Das Wort ist schwer.","GERMAN"
+aber,nhưng,/ˈaːbɐ̯/,"Ich bin müde, aber glücklich.","GERMAN"
+was,gì,điều gì,/vas/,"Was machst du?","GERMAN"
+einige,một số,/ˈaɪ̯nɪɡə/,"Ich habe einige Bücher.","GERMAN"
+ist,là,/ɪst/,"Das ist interessant.","GERMAN"
+es,nó,/ɛs/,"Es regnet heute.","GERMAN"
+Sie,bạn (formal),/ziː/,"Wie geht es Ihnen?","GERMAN"
+oder,hoặc,/ˈoːdɐ̯/,"Möchtest du Tee oder Kaffee?","GERMAN"
+hatte,đã có,/ˈhatə/,"Er hatte viel Zeit.","GERMAN"
+die,mạnh từ,/diː/,"Die Katze ist schwarz.","GERMAN"
+von,của,/fɔn/,"Das Buch ist von ihm.","GERMAN"
+zu,đến,/tsuː/,"Geh zur Tür.","GERMAN"
+und,và,/ʊnt/,"Kaffee und Kuchen.","GERMAN"
+wir,chúng tôi,/viːɐ̯/,"Wir lernen Deutsch.","GERMAN"
+können,có thể,/ˈkœnən/,"Ich kann schwimmen.","GERMAN"
+andere,khác,/ˈandəʁə/,"Ich brauche andere Schuhe.","GERMAN"
+waren,đã là,/ˈvaːʁən/,"Sie waren in Berlin.","GERMAN"
+tun,làm,/tuːn/,"Was soll ich tun?","GERMAN"
+ihre,của họ,/ˈiːʁə/,"Ihre Schule ist groß.","GERMAN"
+Zeit,thời gian,/tsaɪ̯t/,"Ich habe keine Zeit.","GERMAN"
+wenn,nếu,/vɛn/,"Wenn du kommst, rufe mich an.","GERMAN"
+werden,sẽ,trở nên,/ˈveːɐ̯dən/,"Es wird kalt.","GERMAN"
+sagte,đã nói,/ˈzaːktə/,"Er sagte die Wahrheit.","GERMAN"
+jeder,mỗi người,/ˈjeːdɐ̯/,"Jeder Mensch ist anders.","GERMAN"
+sagen,nói,/ˈzaːɡən/,"Was willst du sagen?","GERMAN"
+tut,làm,/tuːt/,"Er tut seine Arbeit gut.","GERMAN"
+Satz,câu,/zats/,"Schreib einen Satz.","GERMAN"
+drei,ba,/dʁaɪ̯/,"Ich habe drei Kinder.","GERMAN"
+wollen,muốn,/ˈvɔlən/,"Ich will nach Hause.","GERMAN"
+Luft,không khí,/lʊft/,"Die Luft ist frisch.","GERMAN"
+gut,tốt,/ɡuːt/,"Das Essen schmeckt gut.","GERMAN"
+auch,cũng,/aʊ̯x/,"Ich bin auch müde.","GERMAN"
+spielen,chơi,/ˈʃpiːlən/,"Die Kinder spielen im Garten.","GERMAN"
+klein,nhỏ,/klaɪ̯n/,"Das Haus ist klein.","GERMAN"
+Ende,kết thúc,/ˈɛndə/,"Am Ende des Films.","GERMAN"
+setzen,đặt,/ˈzɛtsən/,"Setz dich bitte hin.","GERMAN"
+Zuhause,nhà,/tsuːˈhaʊ̯zə/,"Ich bin zuhause.","GERMAN"
+lesen,đọc,/ˈleːzən/,"Ich lese ein Buch.","GERMAN"
+seits,bên,/zaɪ̯ts/,"Er steht seits des Hauses.","GERMAN"
+Hafen,cảng,/ˈhaːfən/,"Das Schiff liegt im Hafen.","GERMAN"
+groß,lớn,/ɡʁoːs/,"Das Haus ist groß.","GERMAN"
+buchstabieren,đánh vần,/ˌbʊxʃtaˈbiːʁən/,"Kannst du das Wort buchstabieren?","GERMAN"
+hinzufügen,thêm,/ˌhɪntsuˈfyːɡn̩/,"Ich möchte Zucker hinzufügen.","GERMAN"
+Lande,đất,/ˈlandə/,"Das Lande ist fruchtbar.","GERMAN"
+hier,ở đây,/hiːɐ̯/,"Hier ist mein Platz.","GERMAN"
+muss,phải,/mʊs/,"Ich muss jetzt gehen.","GERMAN"
+hoch,cao,/hoːx/,"Der Berg ist sehr hoch.","GERMAN"
+so,như vậy,/zoː/,"Es ist so schön!","GERMAN"
+folgen,theo sau,/ˈfɔlɡn̩/,"Folgen Sie mir bitte.","GERMAN"
+Akt,hành động,/akt/,"Der dritte Akt beginnt.","GERMAN"
+warum,tại sao,/vaˈʁʏm/,"Warum lachst du?","GERMAN"
+fragen,hỏi,/ˈfʁaːɡn̩/,"Darf ich etwas fragen?","GERMAN"
+Männer,đàn ông,/ˈmɛnɐ̯/,"Die Männer arbeiten hart.","GERMAN"
+Veränderung,thay đổi,/fɛɐ̯ˈʔɛndəʁʊŋ/,"Eine große Veränderung geschah.","GERMAN"
+ging,đã đi,/ɡɪŋ/,"Er ging nach Hause.","GERMAN"
+Licht,ánh sáng,/lɪçt/,"Das Licht ist hell.","GERMAN"
+Art,loại,/aʁt/,"Was für eine Art magst du?","GERMAN"
+müssen,phải,/ˈmʏsn̩/,"Du musst lernen.","GERMAN"
+Haus,nhà,/haʊ̯s/,"Das Haus ist groß.","GERMAN"
+Bild,hình ảnh,/bɪlt/,"Das Bild ist schön.","GERMAN"
+versuchen,thử,/fɛɐ̯ˈzuːxn̩/,"Ich versuche mein Bestes.","GERMAN"
+uns,chúng tôi,/ʊns/,"Sieh uns an!","GERMAN"
+wieder,lại,/ˈviːdɐ̯/,"Ich komme wieder.","GERMAN"
+Tier,động vật,/tiːɐ̯/,"Das Tier läuft schnell.","GERMAN"
+Punkt,điểm,/pʊŋkt/,"Das ist ein wichtiger Punkt.","GERMAN"
+Mutter,mẹ,/ˈmʊtɐ̯/,"Meine Mutter kocht gut.","GERMAN"
+Welt,thế giới,/vɛlt/,"Die Welt ist groß.","GERMAN"
+in der Nähe von,gần,/ɪn deːɐ̯ ˈnɛːə fɔn/,"Das Haus ist in der Nähe von der Schule.","GERMAN"
+bauen,xây,/ˈbaʊ̯ən/,"Wir bauen ein neues Haus.","GERMAN"
+selbst,bản thân,/zɛlpst/,"Ich mache es selbst.","GERMAN"
+Erde,trái đất,/ˈeːɐ̯də/,"Die Erde dreht sich.","GERMAN"
+Vater,cha,/ˈfaːtɐ̯/,"Mein Vater arbeitet viel.","GERMAN"
+neu,mới,/nɔʏ̯/,"Ich habe ein neues Auto.","GERMAN"
+Arbeit,công việc,/ˈʔaɐ̯baɪ̯t/,"Ich habe viel Arbeit.","GERMAN"
+Teil,phần,/taɪ̯l/,"Ein großer Teil ist fertig.","GERMAN"
+nehmen,lấy,/ˈneːmən/,"Nimm bitte ein Glas Wasser.","GERMAN"
+erhalten,nhận được,/ɛɐ̯ˈhaltn̩/,"Ich habe deinen Brief erhalten.","GERMAN"
+Ort,nơi,/ɔʁt/,"Das ist ein schöner Ort.","GERMAN"
+gemacht,đã làm,/ɡəˈmaxt/,"Das Essen ist selbst gemacht.","GERMAN"
+leben,sống,/ˈleːbn̩/,"Wir leben in Deutschland.","GERMAN"
+wo,ở đâu,/voː/,"Wo wohnst du?","GERMAN"
+nach,sau,/naːx/,"Nach dem Essen gehe ich.","GERMAN"
+zurück,trở lại,/tsuˈʁʏk/,"Komm bitte zurück!","GERMAN"
+wenig,ít,/ˈvɛnɪç/,"Ich habe wenig Zeit.","GERMAN"
+nur,chỉ,/nuːɐ̯/,"Ich will nur schlafen.","GERMAN"
+Runde,vòng,/ˈʁʊndə/,"Wir machen eine Runde.","GERMAN"
+Mann,đàn ông,/man/,"Der Mann ist groß.","GERMAN"
+Jahr,năm,/jaːɐ̯/,"Das Jahr hat zwölf Monate.","GERMAN"
+kam,đã đến,/kaːm/,"Er kam gestern an.","GERMAN"
+zeigen,cho thấy,/ˈtseːɡn̩/,"Kannst du mir den Weg zeigen?","GERMAN"
+mir,tôi (đối tượng),/miːɐ̯/,"Gib mir bitte Wasser.","GERMAN"
+geben,cho,/ˈɡeːbn̩/,"Ich gebe dir ein Geschenk.","GERMAN"
+unsere,của chúng tôi,/ˈʔʊnzəʁə/,"Unsere Schule ist neu.","GERMAN"
+unter,dưới,/ˈʔʊntɐ̯/,"Das Buch liegt unter dem Tisch.","GERMAN"
+Name,tên,/ˈnaːmə/,"Wie ist dein Name?","GERMAN"
+sehr,rất,/zeːɐ̯/,"Das Essen ist sehr lecker.","GERMAN"
+Formular,mẫu đơn,/fɔʁmuˈlaːɐ̯/,"Füll bitte das Formular aus.","GERMAN"
+denken,nghĩ,/ˈdɛŋkn̩/,"Ich denke, also bin ich.","GERMAN"
+Hilfe,giúp đỡ,/ˈhɪlfə/,"Ich brauche deine Hilfe.","GERMAN"
+niedrig,thấp,/ˈniːdʁɪç/,"Der Preis ist niedrig.","GERMAN"
+Linie,dòng,/ˈliːni̯ə/,"Zieh eine gerade Linie.","GERMAN"
+abweichen,lệch,/ˈapˌvaɪ̯çn̩/,"Der Weg weicht ab.","GERMAN"
+wiederum,lại,/viːdɐ̯ˈʔʊm/,"Er kam wiederum zu spät.","GERMAN"
+Ursache,nguyên nhân,/ˈʔuːɐ̯zaxə/,"Was ist die Ursache?","GERMAN"
+viel,nhiều,/fiːl/,"Ich habe viel zu tun.","GERMAN"
+bedeuten,có nghĩa,/bəˈdɔʏ̯tn̩/,"Was bedeutet das Wort?","GERMAN"
+vor,trước,/foːɐ̯/,"Steh vor der Klasse.","GERMAN"
+Umzug,chuyển nhà,/ˈʔʊmtsuːk/,"Der Umzug war anstrengend.","GERMAN"
+Recht,quyền,/ʁɛçt/,"Du hast recht.","GERMAN"
+Junge,cậu bé,/ˈjʊŋə/,"Der Junge spielt im Park.","GERMAN"
+alt,già,/alt/,"Das Gebäude ist sehr alt.","GERMAN"
+gleich,giống nhau,/ɡlaɪ̯ç/,"Das sieht gleich aus.","GERMAN"
+alle,tất cả,/ˈalə/,"Alle Menschen sind verschieden.","GERMAN"
+da,ở đó,/daː/,"Da ist mein Haus.","GERMAN"
+nach oben,lên trên,/naːx ˈʔoːbn̩/,"Geh nach oben!","GERMAN"
+Verwendung,sử dụng,/fɛɐ̯ˈvɛndʊŋ/,"Die Verwendung ist einfach.","GERMAN"
+Ihre,của bạn,/ˈiːʁə/,"Ihre Antwort ist richtig.","GERMAN"
+Weg,đường,/veːk/,"Das ist der richtige Weg.","GERMAN"
+über,về,/ˈyːbɐ̯/,"Wir sprechen über das Thema.","GERMAN"
+viele,nhiều,/ˈfiːlə/,"Es gibt viele Bücher.","GERMAN"
+dann,sau đó,/dan/,"Erst lernen, dann spielen.","GERMAN"
+schreiben,viết,/ˈʃʁaɪ̯bn̩/,"Ich schreibe einen Brief.","GERMAN"
+würde,sẽ,/ˈvʏɐ̯də/,"Ich würde gerne kommen.","GERMAN"
+diese,này,/ˈdiːzə/,"Diese Katze ist süß.","GERMAN"
+lange,lâu,/ˈlaŋə/,"Das dauert lange.","GERMAN"
+machen,làm,/ˈmaxn̩/,"Was machst du gern?","GERMAN"
+Sache,điều,/ˈzaxə/,"Die Sache ist erledigt.","GERMAN"
+sehen,nhìn,/ˈzeːən/,"Ich kann das Meer sehen.","GERMAN"
+ihm,anh ấy (đối tượng),/iːm/,"Ich gebe ihm das Buch.","GERMAN"
+zwei,hai,/tsvaɪ̯/,"Ich habe zwei Hunde.","GERMAN"
+hat,có,/hat/,"Er hat ein Auto.","GERMAN"
+suchen,tìm kiếm,/ˈzuːxn̩/,"Ich suche meine Brille.","GERMAN"
+mehr,hơn,/meːɐ̯/,"Ich will mehr Zeit.","GERMAN"
+Tag,ngày,/taːk/,"Heute ist ein schöner Tag.","GERMAN"
+könnte,có thể,/ˈkœtə/,"Er könnte recht haben.","GERMAN"
+gehen,đi,/ˈɡeːən/,"Ich gehe zur Schule.","GERMAN"
+kommen,đến,/ˈkɔmən/,"Komm bitte her!","GERMAN"
+tat,đã làm,/taːt/,"Er tat, was er konnte.","GERMAN"
+Anzahl,số lượng,/ˈantʃaːl/,"Eine große Anzahl von Leuten.","GERMAN"
+klingen,nghe,/ˈklɪŋən/,"Das klingt gut!","GERMAN"
+nicht,không,/nɪçt/,"Das ist nicht wahr.","GERMAN"
+am meisten,nhất,/am ˈmiːstən/,"Das gefällt mir am meisten.","GERMAN"
+Menschen,người,/ˈmɛnʃən/,"Viele Menschen kommen hierher.","GERMAN"
+meine,của tôi,/ˈmaɪ̯nə/,"Das ist meine Schule.","GERMAN"
+wissen,biết,/ˈvɪsn̩/,"Ich weiß die Antwort nicht.","GERMAN"
+Wasser,nước,/ˈvaːsɐ̯/,"Ich trinke gern Wasser.","GERMAN"
+als,khi,hơn,/als/,"Ich bin größer als du.","GERMAN"
+Anruf,cuộc gọi,/ˈʔanʁuːf/,"Ich bekomme einen Anruf.","GERMAN"
+erste,đầu tiên,/ˈeːɐ̯stə/,"Das ist meine erste Reise.","GERMAN"
+wer,ai,/veːɐ̯/,"Wer bist du?","GERMAN"
+nach unten,xuống,/naːx ˈʔuːdn̩/,"Geh bitte nach unten!","GERMAN"
+Seite,trang,/ˈzaɪ̯tə/,"Dreh die Seite um.","GERMAN"
+gewesen,đã là,/ɡəˈveːzn̩/,"Er ist schon dort gewesen.","GERMAN"
+jetzt,bây giờ,/jɛtst/,"Jetzt ist es Zeit zu gehen.","GERMAN"
+finden,tìm thấy,/ˈfɪndn̩/,"Ich kann den Schlüssel nicht finden.","GERMAN"
+Kopf,đầu,/kɔpf/,"Ich habe Kopfschmerzen.","GERMAN"
+stehen,đứng,/ˈʃteːən/,"Ich stehe auf.","GERMAN"
+besitzen,sở hữu,/bəˈzɪtsn̩/,"Er besitzt ein großes Haus.","GERMAN"
+sollte,nên,/ˈzɔltə/,"Du solltest mehr schlafen.","GERMAN"
+Land,đất nước,/lant/,"Das Land ist schön.","GERMAN"
+gefunden,đã tìm thấy,/ɡəˈfʊndən/,"Ich habe das Buch gefunden.","GERMAN"
+Antwort,câu trả lời,/ˈantvɔʁt/,"Kannst du die Antwort sagen?","GERMAN"
+Schule,trường học,/ˈʃuːlə/,"Die Schule beginnt um acht Uhr.","GERMAN"
+wachsen,lớn lên,/ˈvaksn̩/,"Die Kinder wachsen schnell.","GERMAN"
+Studie,nghiên cứu,/ˈʃtuːdi̯ə/,"Die Studie zeigt neue Ergebnisse.","GERMAN"
+noch,còn,/nɔx/,"Ich habe noch Zeit.","GERMAN"
+lernen,học,/ˈlɛɐ̯nən/,"Wir lernen Deutsch.","GERMAN"
+Anlage,cây trồng,/ˈʔanlaːɡə/,"Die Anlage braucht Wasser.","GERMAN"
+Abdeckung,vỏ,nắp,/ˈapdɛkʊŋ/,"Die Abdeckung ist aus Metall.","GERMAN"
+Lebensmittel,thực phẩm,/ˈleːbn̩sˌmɪtl̩/,"Ich kaufe Lebensmittel ein.","GERMAN"
+Sonne,mặt trời,/ˈzɔnə/,"Die Sonne scheint hell.","GERMAN"
+vier,bốn,/fiːɐ̯/,"Wir haben vier Jahreszeiten.","GERMAN"
+zwischen,giữa,/ˈtsvɪʃən/,"Das Buch liegt zwischen den Heften.","GERMAN"
+Zustand,trạng thái,/ˈtsuːʃtant/,"Der Zustand ist gut.","GERMAN"
+halten,giữ,/ˈhaltn̩/,"Bitte halten Sie die Tür.","GERMAN"
+Auge,mắt,/ˈaʊ̯ɡə/,"Die Augen sind blau.","GERMAN"
+nie,không bao giờ,/niː/,"Ich war nie in Paris.","GERMAN"
+letzte,cuối cùng,/ˈlɛtstə/,"Das war das letzte Mal.","GERMAN"
+lassen,để,/ˈlasn̩/,"Lass mich in Ruhe!","GERMAN"
+Gedanken,suy nghĩ,/ɡəˈdaŋkən/,"Ich habe viele Gedanken.","GERMAN"
+Stadt,thành phố,/ʃtat/,"Die Stadt ist groß.","GERMAN"
+Baum,cây,/baʊ̯m/,"Der Baum ist hoch.","GERMAN"
+überqueren,vượt qua,/yːbɐ̯ˈkveːʁən/,"Wir müssen die Straße überqueren.","GERMAN"
+Bauernhof,trang trại,/ˈbaʊ̯ɐ̯nhɔf/,"Der Bauernhof liegt draußen.","GERMAN"
+schwer,nặng,/ʃveːɐ̯/,"Das Paket ist schwer.","GERMAN"
+Beginn,bắt đầu,/bəˈɡɪn/,"Der Beginn war schwer.","GERMAN"
+Macht,sức mạnh,/maxt/,"Die Macht ist groß.","GERMAN"
+Geschichte,lịch sử,/ɡəˈʃɪçtə/,"Die Geschichte ist interessant.","GERMAN"
+Säge,cưa,/ˈzɛːɡə/,"Die Säge ist scharf.","GERMAN"
+weit,xa,/vaɪ̯t/,"Das ist nicht weit von hier.","GERMAN"
+Meer,biển,/meːɐ̯/,"Das Meer ist blau.","GERMAN"
+ziehen,kéo,/ˈtsiːən/,"Zieh bitte die Tür zu.","GERMAN"
+links,trái,/lɪŋks/,"Biege links ab.","GERMAN"
+spät,muộn,/ʃpɛːt/,"Es ist schon spät.","GERMAN"
+laufen,chạy,/ˈlaʊ̯fn̩/,"Die Kinder laufen im Park.","GERMAN"
+während,trong khi,/ˈvɛʁənt/,"Während des Essens spreche ich nicht.","GERMAN"
+Presse,báo chí,/ˈpʁɛsə/,"Die Presse berichtet darüber.","GERMAN"
+schließen,đóng,/ˈʃliːsn̩/,"Schließ bitte die Tür.","GERMAN"
+Nacht,đêm,/naxt/,"Die Nacht ist lang.","GERMAN"
+realen,thực tế,/ʁeˈaːlən/,"Das sind reale Probleme.","GERMAN"
+Leben,cuộc sống,/ˈleːbn̩/,"Das Leben ist schön.","GERMAN"
+wenige,ít,/ˈvenɪɡə/,"Es gibt wenige Menschen hier.","GERMAN"
+Norden,phía bắc,/ˈnɔʁdn̩/,"Der Norden ist kalt.","GERMAN"
+Buch,sách,/buːx/,"Das Buch ist interessant.",GERMAN
+tragen,mang,đeo,/ˈtʁaːɡən/,"Ich trage einen Hut.",GERMAN
+nahm,đã lấy,/naːm/,"Er nahm das Buch vom Tisch.",GERMAN
+Wissenschaft,khoa học,/vɪsənʃaft/,"Die Wissenschaft entwickelt sich schnell.",GERMAN
+essen,ăn,/ˈɛsən/,"Ich esse gerne Äpfel.",GERMAN
+Zimmer,phòng,/ˈtsɪmɐ/,"Das Zimmer ist groß.",GERMAN
+Freund,bạn bè,/fʁɔʏ̯nt/,"Mein Freund heißt Hans.",GERMAN
+begann,bắt đầu,/bəˈɡan/,"Der Film begann um acht Uhr.",GERMAN
+Idee,ý tưởng,/iˈdeː/,"Das ist eine gute Idee.",GERMAN
+Fisch,cá,/fɪʃ/,"Der Fisch schwimmt im Wasser.",GERMAN
+berg,núi,/bɛʁk/,"Der Berg ist sehr hoch.",GERMAN
+Stopp,dừng lại,/ʃtɔp/,"Stopp! Hier darfst du nicht gehen.",GERMAN
+einmal,một lần,/ˈaɪ̯nmaːl/,"Das habe ich nur einmal gesehen.",GERMAN
+Basis,cơ sở,/ˈbaːzɪs/,"Das ist die Basis des Arguments.",GERMAN
+hören,nghe,/ˈhøːʁən/,"Ich höre die Musik gern.",GERMAN
+Pferd,con ngựa,/ˈpfeːɐ̯t/,"Das Pferd läuft schnell.",GERMAN
+Schnitt,lát cắt,/ʃnɪt/,"Der Schnitt ist sehr präzise.",GERMAN
+sicher,chắc chắn,/ˈzɪçɐ/,"Das ist absolut sicher.",GERMAN
+beobachten,quan sát,/bəˈoːbaxtən/,"Ich beobachte die Vögel im Garten.",GERMAN
+Farbe,màu sắc,/ˈfaʁbə/,"Welche Farbe hat das Auto?",GERMAN
+Gesicht,khuôn mặt,/ɡəˈzɪçt/,"Das Gesicht ist rund.",GERMAN
+Holz,gỗ,/hɔlts/,"Das Holz ist sehr hart.",GERMAN
+Haupt-,chính,/haʊ̯pt/,"Das ist die Hauptsache.",GERMAN
+geöffnet,mở,/ɡəˈœfnət/,"Das Fenster ist geöffnet.",GERMAN
+scheinen,chiếu sáng,/ˈʃaɪ̯nən/,"Die Sonne scheint heute.",GERMAN
+zusammen,cùng nhau,/tsuˈzamən/,"Wir gehen zusammen zur Schule.",GERMAN
+nächste,tiếp theo,/ˈnɛçstə/,"Das ist die nächste Station.",GERMAN
+weiß,trắng,/vaɪ̯s/,"Der Schnee ist weiß.",GERMAN
+Kinder,trẻ em,/ˈkɪndɐ/,"Die Kinder spielen im Garten.",GERMAN
+Start,sự bắt đầu,/ʃtaʁt/,"Der Start ist um 8 Uhr.",GERMAN
+bekam,đã nhận được,/bəˈkaːm/,"Er bekam ein Geschenk zum Geburtstag.",GERMAN
+Beispiel,ví dụ,/ˈbaɪ̯ˌzɪpl̩/,"Das ist ein gutes Beispiel.",GERMAN
+erleichtern,làm dễ dàng,/ɛɐ̯ˈlaɪ̯çtɐn/,"Das erleichtert die Arbeit sehr.",GERMAN
+Papier,giấy,/paˈpiːɐ̯/,"Das Papier ist weiß.",GERMAN
+Gruppe,nhóm,/ˈɡʁʊpə/,"Die Gruppe ist sehr groß.",GERMAN
+immer,luôn luôn,/ˈɪmɐ/,"Es regnet immer am Wochenende.",GERMAN
+Musik,âm nhạc,/muˈziːk/,"Die Musik ist sehr schön.",GERMAN
+diejenigen,những người đó,/diːˈjeːnɪɡən/,"Diejenigen, die kommen, sind willkommen.",GERMAN
+beide,cả hai,/ˈbaɪ̯də/,"Beide Kinder spielen im Park.",GERMAN
+Marke,nhãn hiệu,/ˈmaʁkə/,"Welche Marke bevorzugst du?",GERMAN
+oft,thường xuyên,/ɔft/,"Ich besuche sie oft am Wochenende.",GERMAN
+Schreiben,viết,/ˈʃʁaɪ̯bən/,"Das Schreiben ist gar nicht schwer.",GERMAN
+bis,cho đến khi,/bɪs/,"Ich warte bis Montag.",GERMAN
+Meile,dặm,/ˈmaɪ̯lə/,"Die Entfernung beträgt zehn Meilen.",GERMAN
+Fluss,sông,/flʊs/,"Der Fluss fließt durch die Stadt.",GERMAN
+Auto,ô tô,/ˈaʊ̯toː/,"Das Auto ist ganz neu.",GERMAN
+Füße,bàn chân,/ˈfyːtsə/,"Meine Füße tun weh nach dem langen Gehen.",GERMAN
+Pflege,sự chăm sóc,/ˈpfl̩eːɡə/,"Die Pflege der Pflanzen ist wichtig.",GERMAN
+zweite,thứ hai,/ˈtsvaɪ̯tə/,"Das ist meine zweite Meinung.",GERMAN
+genug,đủ,/ɡəˈnuːk/,"Das ist genug für heute.",GERMAN
+Ebene,đồng bằng,/ˈeːbənə/,"Die Ebene erstreckt sich weit.",GERMAN
+Mädchen,cô gái,/ˈmɛːtçən/,"Das Mädchen liest ein Buch.",GERMAN
+üblich,thông thường,/yːblɪç/,"Das ist üblich in Deutschland.",GERMAN
+jung,trẻ,/jʊŋ/,"Die Kinder sind noch jung.",GERMAN
+bereit,sẵn sàng,/bəˈʁaɪ̯t/,"Ich bin bereit für die Prüfung.",GERMAN
+oben,ở trên,/ˈoːbən/,"Das Buch liegt oben auf dem Tisch.",GERMAN
+je,từng,/jeː/,"Das ist das beste Buch, das ich je gelesen habe.",GERMAN
+rot,đỏ,/ʁoːt/,"Die Tomaten sind rot.",GERMAN
+Liste,danh sách,/ˈlɪstə/,"Mache eine Liste für den Einkauf.",GERMAN
+obwohl,mặc dù,/ɔpˈvoːl/,"Obwohl es regnet, gehe ich spazieren.",GERMAN
+fühlen,cảm thấy,/ˈfyːlən/,"Ich fühle mich heute gut.",GERMAN
+Vortrag,bài giảng,/ˈfoːɐ̯ˌtʁaːk/,"Der Vortrag war sehr interessant.",GERMAN
+Vogel,con chim,/ˈfoːɡl̩/,"Der Vogel singt im Baum.",GERMAN
+bald,sớm,/balt/,"Ich komme bald nach Hause.",GERMAN
+Körper,cơ thể,/ˈkœʁpɐ/,"Sport ist gut für den Körper.",GERMAN
+Hund,con chó,/hʊnt/,"Der Hund läuft im Park.",GERMAN
+Familie,gia đình,/faˈmiːli̯ə/,"Meine Familie lebt in Berlin.",GERMAN
+direkt,trực tiếp,/diˈʁɛkt/,"Geh direkt nach Hause.",GERMAN
+Pose,tư thế,/ˈpoːzə/,"Die Pose sieht elegant aus.",GERMAN
+verlassen,rời đi,/fɛɐ̯ˈlasən/,"Ich muss jetzt das Haus verlassen.",GERMAN
+Lied,bài hát,/liːt/,"Das Lied ist sehr schön.",GERMAN
+messen,đo,/ˈmɛsən/,"Wir müssen die Länge messen.",GERMAN
+Tür,cửa,/tyːɐ̯/,"Die Tür ist offen.",GERMAN
+Produkt,sản phẩm,/pʁoˈdʊkt/,"Das Produkt ist von hoher Qualität.",GERMAN
+schwarz,đen,/ʃvarts/,"Das Auto ist schwarz.",GERMAN
+kurz,ngắn,/kʊʁts/,"Das Buch ist kurz.",GERMAN
+Zahl,số,/tsaːl/,"Die Zahl ist drei.",GERMAN
+Klasse,lớp học,/ˈklasə/,"Die Klasse ist sehr groß.",GERMAN
+Wind,gió,/vɪnt/,"Der Wind weht heute stark.",GERMAN
+Frage,câu hỏi,/ˈfʁaːɡə/,"Ich habe eine Frage an dich.",GERMAN
+passieren,xảy ra,/paˈsiːʁən/,"Was ist hier passiert?",GERMAN
+vollständig,hoàn chỉnh,/fɔlˈʃtɛndɪç/,"Das ist eine vollständige Liste.",GERMAN
+Schiff,tàu,/ʃɪf/,"Das Schiff fährt über das Meer.",GERMAN
+area,khu vực,/aˈʁeːa/,"Die Area ist sehr groß.",GERMAN
+Hälfte,một nửa,/ˈhɛlftə/,"Die Hälfte des Kuchens ist genug.",GERMAN
+Stein,đá,/ʃtaɪ̯n/,"Der Stein ist sehr schwer.",GERMAN
+bestellen,đặt hàng,/bəˈʃtɛlən/,"Ich möchte eine Pizza bestellen.",GERMAN
+Feuer,lửa,/ˈfɔʏ̯ɐ/,"Das Feuer ist schön warm.",GERMAN
+Süden,phía nam,/ˈzyːdən/,"Der Süden ist wärmer.",GERMAN
+Problem,vấn đề,/pʁoˈbleːm/,"Das ist kein Problem für mich.",GERMAN
+Stück,miếng,/ʃtʏk/,"Ich möchte ein Stück Kuchen.",GERMAN
+wusste,đã biết,/ˈvʊstə/,"Ich wusste das schon lange.",GERMAN
+seit,kể từ,/zaɪ̯t/,"Seit wann lebst du hier?",GERMAN
+obere,trên,/ˈoːbəʁə/,"Das ist die obere Etage.",GERMAN
+ganze,toàn bộ,/ˈɡanzə/,"Das ist die ganze Wahrheit.",GERMAN
+König,nhà vua,/ˈkøːnɪç/,"Der König lebt im Schloss.",GERMAN
+Straße,đường phố,/ˈʃtʁaːsə/,"Die Straße ist sehr lang.",GERMAN
+Zoll,inch,/tsɔl/,"Das Maß ist zwei Zoll.",GERMAN
+multiplizieren,nhân,/mʊltipliˈtsiːʁən/,"Wir müssen diese Zahlen multiplizieren.",GERMAN
+nichts,không có gì,/nɪçts/,"Ich habe nichts gefunden.",GERMAN
+Kurs,khóa học,/kʊʁs/,"Der Kurs beginnt morgen.",GERMAN
+bleiben,ở lại,/ˈblaɪ̯bən/,"Ich möchte hier bleiben.",GERMAN
+Rad,bánh xe,/ʁaːt/,"Das Rad dreht sich schnell.",GERMAN
+voll,đầy,/fɔl/,"Das Glas ist voll mit Wasser.",GERMAN
+Kraft,lực,/kʁaft/,"Die Kraft ist sehr groß.",GERMAN
+blau,xanh dương,/blaʊ̯/,"Der Himmel ist heute blau.",GERMAN
+Objekt,đối tượng,/ɔpˈjɛkt/,"Das Objekt ist sehr groß.",GERMAN
+entscheiden,quyết định,/ɛntˈʃaɪ̯dən/,"Wir müssen das jetzt entscheiden.",GERMAN
+Oberfläche,bề mặt,/ˈoːbɐˌflɛçə/,"Die Oberfläche ist ganz glatt.",GERMAN
+tief,sâu,/tiːf/,"Der See ist sehr tief.",GERMAN
+Mond,mặt trăng,/moːnt/,"Der Mond scheint heute sehr hell.",GERMAN
+Insel,đảo,/ˈɪnzəl/,"Die Insel ist sehr schön.",GERMAN
+Fuß,bàn chân,/fuːs/,"Mein Fuß tut weh.",GERMAN
+System,hệ thống,/zʏsˈteːm/,"Das System funktioniert sehr gut.",GERMAN
+beschäftigt,bận rộn,/bəˈʃɛftɪçt/,"Ich bin den ganzen Tag beschäftigt.",GERMAN
+Prüfung,bài kiểm tra,/ˈpʁyːfʊŋ/,"Die Prüfung ist morgen.",GERMAN
+Rekord,kỷ lục,/ʁɛˈkɔʁt/,"Das ist ein neuer Rekord.",GERMAN
+Boot,thuyền,/boːt/,"Das Boot schwimmt auf dem Wasser.",GERMAN
+gemeinsam,chung,/ɡəˈmaɪ̯nzam/,"Wir arbeiten gemeinsam an dem Projekt.",GERMAN
+goldenen,vàng,/ˈɡɔldənən/,"Die goldenen Ringe sind sehr schön.",GERMAN
+möglich,có thể,/ˈmøːklɪç/,"Das ist alles möglich.",GERMAN
+Flugzeug,máy bay,/ˈfluːkt͡sɔɪ̯k/,"Das Flugzeug fliegt sehr hoch.",GERMAN
+statt,thay vì,/ʃtat/,"Statt Kaffee trinke ich Tee.",GERMAN
+trocken,khô,/ˈtʁɔkən/,"Das Wetter ist heute sehr trocken.",GERMAN
+Wunder,kỳ diệu,/ˈvʊndɐ/,"Das ist ein echtes Wunder.",GERMAN
+Lachen,cười,/ˈlaxən/,"Das Lachen der Kinder ist ansteckend.",GERMAN
+tausend,nghìn,/ˈtaʊ̯zɛnt/,"Es sind tausend Menschen hier.",GERMAN
+lief,chạy,/liːf/,"Er lief sehr schnell nach Hause.",GERMAN
+überprüfen,kiểm tra,/yːbɐˈpʁyːfən/,"Wir müssen das noch überprüfen.",GERMAN
+Spiel,trò chơi,/ʃpiːl/,"Das Spiel macht viel Spaß.",GERMAN
+Form,hình dạng,/fɔʁm/,"Die Form ist rund.",GERMAN
+gleichsetzen,đặt bằng nhau,/ˈɡlaɪ̯çzɛtsən/,"Wir können diese Werte gleichsetzen.",GERMAN
+Fehl,lỗi,/feːl/,"Das ist ein großer Fehl.",GERMAN
+gebracht,đã mang đến,/bəˈʁaxt/,"Er hat das Buch gebracht.",GERMAN
+Wärme,nhiệt,/ˈvɛʁmə/,"Die Wärme der Sonne ist angenehm.",GERMAN
+Schnee,tuyết,/ʃneː/,"Der Schnee fällt im Winter.",GERMAN
+Reifen,lốp xe,/ˈʁaɪ̯fən/,"Der Reifen ist platt.",GERMAN
+bringen,mang đến,/ˈbʁɪŋən/,"Kannst du das bitte bringen?",GERMAN
+ja,vâng,/jaː/,"Ja, das stimmt genau.",GERMAN
+entfernt,xa,/ɛntˈfɛʁnt/,"Die Stadt ist weit entfernt.",GERMAN
+füllen,đổ đầy,/ˈfʏlən/,"Bitte füllen Sie das Formular aus.",GERMAN
+Osten,phía đông,/ˈɔstən/,"Die Sonne geht im Osten auf.",GERMAN
+malen,vẽ,/ˈmaːlən/,"Ich möchte ein Bild malen.",GERMAN
+Sprache,ngôn ngữ,/ˈʃpʁaːxə/,"Die deutsche Sprache ist interessant.",GERMAN
+Einheit,đơn vị,/ˈaɪ̯nhaɪ̯t/,"Die Einheit ist Meter.",GERMAN
+fein,tốt,/faɪ̯n/,"Das ist fein so, danke.",GERMAN
+fliegen,bay,/ˈfliːɡən/,"Die Vögel fliegen nach Süden.",GERMAN
+fallen,rơi,/ˈfalən/,"Die Blätter fallen im Herbst.",GERMAN
+führen,dẫn dắt,/ˈfyːʁən/,"Er führt die Gruppe an.",GERMAN
+Schrei,tiếng hét,/ʃʁaɪ̯/,"Der Schrei war sehr laut.",GERMAN
+dunkel,tối,/ˈdʊŋkl̩/,"Der Raum ist sehr dunkel.",GERMAN
+Maschine,máy,/maˈʃiːnə/,"Die Maschine funktioniert nicht.",GERMAN
+note,ghi chú,/ˈnoːtə/,"Bitte notieren Sie das.",GERMAN
+warten,chờ,/ˈvaʁtən/,"Ich warte auf dich.",GERMAN
+Plan,kế hoạch,/plan/,"Der Plan ist gut durchdacht.",GERMAN
+Abbildung,hình minh họa,/ˈapbɪldʊŋ/,"Die Abbildung zeigt das Modell.",GERMAN
+Stern,ngôi sao,/ʃtɛʁn/,"Der Stern leuchtet am Himmel.",GERMAN
+Kasten,hộp,/ˈkastən/,"Der Kasten ist sehr groß.",GERMAN
+Nomen,danh từ,/ˈnoːmən/,"Haus ist ein Nomen.",GERMAN
+Feld,cánh đồng,/fɛlt/,"Das Feld ist wunderschön grün.",GERMAN
+Rest,phần còn lại,/ʁɛst/,"Der Rest ist für morgen.",GERMAN
+richtig,đúng,/ˈʁɪçtɪç/,"Das ist völlig richtig.",GERMAN
+fähig,có khả năng,/ˈfɛːɪç/,"Er ist fähig, das zu tun.",GERMAN
+Pfund,pao,/pfʊnt/,"Ein Pfund sind 500 Gramm.",GERMAN
+getan,đã làm,/ɡəˈtaːn/,"Ich habe es nicht getan.",GERMAN
+Schönheit,vẻ đẹp,/ˈʃøːnhaɪ̯t/,"Die Schönheit der Natur ist zeitlos.",GERMAN
+Antriebs,động lực,/ˈantʁiːps/,"Der Antrieb des Motors ist stark.",GERMAN
+stand,đứng,/ʃtant/,"Er stand vor der Tür.",GERMAN
+enthalten,chứa,/ɛntˈhalən/,"Das Paket enthält Bücher.",GERMAN
+Front,mặt trận,/fʁɔnt/,"Die Front bewegt sich nach Osten.",GERMAN
+lehren,dạy,/ˈleːʁən/,"Sie lehrt Deutsch an der Universität.",GERMAN
+Woche,tuần,/ˈvɔxə/,"Die Woche hat sieben Tage.",GERMAN
+Finale,chung kết,/fiˈnaːlə/,"Das Finale ist morgen.",GERMAN
+gab,đã cho,/ɡaːp/,"Er gab mir das Buch.",GERMAN
+grün,xanh lục,/ɡʁyːn/,"Die Blätter sind im Frühling grün.",GERMAN
+oh,ôi,/oː/,"Oh, das ist ja wunderbar!",GERMAN
+entwickeln,phát triển,/ɛntˈvɪkəln/,"Die Stadt entwickelt sich schnell.",GERMAN
+Ozean,đại dương,/oˈtseːan/,"Der Ozean ist riesig.",GERMAN
+warme,ấm,/ˈvaʁmə/,"Die Suppe ist heute warm.",GERMAN
+kostenlos,miễn phí,/ˈkɔstənloːs/,"Der Eintritt ist kostenlos.",GERMAN
+Minute,phút,/miˈnyːtə/,"Warte bitte eine Minute.",GERMAN
+stark,mạnh mẽ,/ʃtaʁk/,"Der Kaffee ist heute sehr stark.",GERMAN
+besondere,đặc biệt,/bəˈzɔndəʁə/,"Das ist ein besonderer Tag.",GERMAN
+Geist,tinh thần,/ɡaɪ̯st/,"Der Geist ist willig, aber das Fleisch ist schwach.",GERMAN
+hinter,phía sau,/ˈhɪntɐ/,"Das Haus ist hinter dem Baum.",GERMAN
+klar,rõ ràng,/klaːɐ̯/,"Das ist ganz klar.",GERMAN
+Schwanz,đuôi,/ʃvants/,"Der Hund wedelt mit dem Schwanz.",GERMAN
+produzieren,sản xuất,/pʁoʦuˈtsiːʁən/,"Die Fabrik produziert viele Autos.",GERMAN
+Tatsache,sự thật,/ˈtatsaxə/,"Das ist eine unbestreitbare Tatsache.",GERMAN
+Raum,không gian,/ʁaʊ̯m/,"Der Raum ist sehr groß.",GERMAN
+gehört,đã nghe,/ɡəˈhøːɐ̯t/,"Ich habe das gehört.",GERMAN
+beste,tốt nhất,/ˈbɛstə/,"Das ist die beste Lösung.",GERMAN
+Stunde,giờ,/ˈʃtʊndə/,"Eine Stunde hat 60 Minuten.",GERMAN
+besser,tốt hơn,/ˈbɛsɐ/,"Das ist viel besser.",GERMAN
+wahr,thật,/vaːɐ̯/,"Das ist absolut wahr.",GERMAN
+hundert,trăm,/ˈhʊndɐt/,"Es sind hundert Menschen hier.",GERMAN
+fünf,năm,/fʏnf/,"Fünf und drei ist acht.",GERMAN
+merken,nhớ,/ˈmɛʁkən/,"Das muss ich mir merken.",GERMAN
+Schritt,bước,/ʃʁɪt/,"Ein Schritt nach dem anderen.",GERMAN
+früh,sớm,/fʁyː/,"Ich stehe jeden Tag früh auf.",GERMAN
+Westen,phía tây,/ˈvɛstən/,"Die Sonne geht im Westen unter.",GERMAN
+Boden,đất,/ˈboːdn̩/,"Der Boden ist heute nass.",GERMAN
+Interesse,quan tâm,/ˌɪntəˈʁɛsə/,"Das Thema ist von großem Interesse.",GERMAN
+erreichen,đạt được,/ɛɐ̯ˈaɪ̯xən/,"Wir haben das Ziel erreicht.",GERMAN
+Verbum,động từ,/ˈvɛʁbʊm/,"Schreiben ist ein Verb.",GERMAN
+singen,hát,/ˈzɪŋən/,"Die Kinder singen ein schönes Lied.",GERMAN
+sechs,sáu,/zɛks/,"Sechs und vier ist zehn.",GERMAN
+Tabelle,bảng,/taˈbeːlə/,"Die Tabelle zeigt alle Zahlen.",GERMAN
+Reise,du lịch,/ˈʁaɪ̯zə/,"Die Reise war wunderschön.",GERMAN
+weniger,ít hơn,/ˈvɛnɪɡɐ/,"Ich möchte weniger arbeiten.",GERMAN
+Morgen,buổi sáng,/ˈmɔʁɡən/,"Guten Morgen, wie geht es dir?",GERMAN
+zehn,mười,/tseːn/,"Zehn minus drei ist sieben.",GERMAN
+einfach,đơn giản,/ˈaɪ̯nfax/,"Die Lösung ist ganz einfach.",GERMAN
+mehrere,một số,/ˈmeːʁəʁə/,"Ich habe mehrere Bücher gelesen.",GERMAN
+Vokal,nguyên âm,/voˈkaːl/,"A, E, I, O, U sind Vokale.",GERMAN
+Krieg,chiến tranh,/kʁiːk/,"Der Krieg dauerte viele Jahre.",GERMAN
+legen,đặt,/ˈleːɡn̩/,"Bitte legen Sie das Buch auf den Tisch.",GERMAN
+gegen,chống lại,/ˈɡeːɡən/,"Das ist gegen die Regeln.",GERMAN
+Muster,mẫu,/ˈmʊstɐ/,"Das Muster ist sehr schön.",GERMAN
+schleppend,chậm,/ˈʃlɛpənt/,"Die Arbeit geht schleppend voran.",GERMAN
+Zentrum,trung tâm,/ˈtsɛntʁʊm/,"Das Zentrum der Stadt ist belebt.",GERMAN
+Liebe,tình yêu,/ˈliːbə/,"Liebe ist das schönste Gefühl.",GERMAN
+Person,người,/pɛɐ̯ˈzoːn/,"Jede Person ist einzigartig.",GERMAN
+Geld,tiền,/ɡɛlt/,"Das Geld ist heute sehr wichtig.",GERMAN
+dienen,phục vụ,/ˈdiːnən/,"Das Restaurant dient gutes Essen.",GERMAN
+erscheinen,xuất hiện,/ɛɐ̯ˈʃaɪ̯nən/,"Das Ergebnis erscheint morgen.",GERMAN
+Karte,bản đồ,/ˈkaʁtə/,"Die Karte zeigt den richtigen Weg.",GERMAN
+regen,mưa,/ˈʁeːɡn̩/,"Es wird heute regnen.",GERMAN
+Regel,quy tắc,/ˈʁeːɡl̩/,"Die Regel ist einfach zu verstehen.",GERMAN
+regieren,cai trị,/ʁɛˈɡiːʁən/,"Der König regiert das Land mit Weisheit.",GERMAN
+Kälte,lạnh,/ˈkɛltə/,"Die Kälte im Winter ist intensiv.",GERMAN
+Hinweis,gợi ý,/ˈhɪnvaɪ̯s/,"Der Hinweis war sehr hilfreich.",GERMAN
+Stimme,giọng nói,/ˈʃtɪmə/,"Seine Stimme ist sehr schön.",GERMAN
+Sinn,giác quan ý nghĩa,/zɪn/,Der Sinn des Lebens ist schwer zu verstehen.,GERMAN
+Hauptstadt,thủ đô,/ˈhaʊptˌʃtat/,Berlin ist die Hauptstadt von Deutschland.,GERMAN
+wird nicht,sẽ không,/vɪɐ̯t nɪçt/,Er wird nicht kommen.,GERMAN
+Stuhl,ghế,/ʃtuːl/,Der Stuhl ist sehr bequem.,GERMAN
+Achtung,cảnh báo sự chú ý,/ˈaxtʊŋ/,Achtung! Baustelle!,GERMAN
+Obst,trái cây,/ɔpst/,Ich esse gerne frisches Obst.,GERMAN
+reich,giàu có,/ʁaɪç/,Er ist sehr reich.,GERMAN
+dick,dày,/dɪk/,Das Buch ist sehr dick.,GERMAN
+Soldat,binh sĩ,/zɔlˈdaːt/,Der Soldat steht vor dem Tor.,GERMAN
+Prozess,quá trình,/pʁoˈt͡sɛs/,Der Prozess dauert lange.,GERMAN
+betreiben,vận hành,/bəˈtʁaɪbən/,Sie betreiben ein Geschäft.,GERMAN
+Praxis,thực hành,/ˈpʁaksɪs/,Die Praxis ist besser als die Theorie.,GERMAN
+trennen,tách ra phân tách,/ˈtʁɛnən/,Wir müssen die Aufgaben trennen.,GERMAN
+schwierig,khó khăn,/ˈʃviːʁɪç/,Die Aufgabe ist sehr schwierig.,GERMAN
+Arzt,bác sĩ,/aʁtst/,Ich gehe zum Arzt.,GERMAN
+Bitte,xin vui lòng,/ˈbɪtə/,Bitte helfen Sie mir.,GERMAN
+schützen,bảo vệ,/ˈʃʏt͡sən/,Wir müssen die Natur schützen.,GERMAN
+Mittag,buổi trưa,/ˈmɪtaːk/,Wir essen am Mittag.,GERMAN
+Ernte,mùa thu hoạch,/ˈɛʁntə/,Die Ernte war in diesem Jahr gut.,GERMAN
+modernen,hiện đại,/moˈdɛʁnən/,Das ist eine moderne Stadt.,GERMAN
+Element,Nguyên tố,/eləˈmɛnt/,Wasser ist ein wichtiges Element.,GERMAN
+treffen,gặp gỡ đánh trúng,/ˈtʁɛfən/,Wir treffen uns morgen.,GERMAN
+Schüler,học sinh,/ˈʃyːlɐ/,Der Schüler lernt viel.,GERMAN
+Ecke,góc,/ˈɛkə/,Das Buch liegt in der Ecke.,GERMAN
+Partei,đảng phái bữa tiệc,/paʁˈtaɪ/,Die Partei hat gewonnen.,GERMAN
+Versorgung,cung cấp снабжение,/fɛɐ̯ˈzɔʁɡʊŋ/,Die Versorgung mit Wasser ist wichtig.,GERMAN
+deren,của người (sở hữu)/,/ˈdeːʁən/,Die Frau, deren Mann arbeitet, ist glücklich.,GERMAN
+lokalisieren,xác định vị trí,/lokaliˈziːʁən/,Wir müssen das Problem lokalisieren.,GERMAN
+Ring,chiếc nhẫn vòng,/ʁɪŋ/,Sie trägt einen goldenen Ring.,GERMAN
+Charakter,tính cách,/kaˈʁaktɐ/,Er hat einen guten Charakter.,GERMAN
+Insekt,côn trùng,/ɪnˈzɛkt/,Das Insekt fliegt im Garten.,GERMAN
+gefangen,bị bắt,/ɡəˈfaŋən/,Der Vogel ist gefangen.,GERMAN
+Funk,đài phát thanh,/fʊŋk/,Wir hören den Funk.,GERMAN
+Speiche,náy bánh xe,/ˈʃpaɪçə/,Die Speiche des Rades ist gebrochen.,GERMAN
+Atom,nguyên tử,/aˈtoːm/,Ein Atom ist sehr klein.,GERMAN
+Mensch,con người,/mɛnʃ/,Der Mensch ist intelligent.,GERMAN
+Wirkung,hiệu ứng,/ˈvɪʁkʊŋ/,Die Wirkung des Medikaments ist stark.,GERMAN
+elektrisch,điện,/eˈlɛktʁɪʃ/,Das Auto ist elektrisch.,GERMAN
+erwarten,mong đợi,/ɛɐ̯ˈvaʁtn̩/,Wir erwarten einen Brief.,GERMAN
+Knochen,xương,/ˈknɔxn̩/,Der Hund kaut auf einem Knochen.,GERMAN
+Schiene,đường ray thanh,/ˈʃiːnə/,Der Zug fährt auf der Schiene.,GERMAN
+vorstellen,giới thiệu tưởng tượng,/foːɐ̯ˈʃtɛlən/,Darf ich mich vorstellen?,GERMAN
+bieten,cung cấp đề nghị,/ˈbiːtn̩/,Das Hotel bietet guten Service.,GERMAN
+zustimmen,đồng ý,/ˈtsuːˌʃtɪmən/,Ich stimme dir zu.,GERMAN
+sanft,dịu dàng,/zaŋft/,Sie sprach mit sanfter Stimme.,GERMAN
+Kapitän,thuyền trưởng,/kapiˈtɛːn/,Der Kapitän steuert das Schiff.,GERMAN
+erraten,đoán,/ɛɐ̯ˈʁaːtn̩/,Kannst du es erraten?,GERMAN
+erforderlich,cần thiết,/ɛɐ̯ˈfɔʁdɐlɪç/,Das ist erforderlich.,GERMAN
+scharf,sắc nhọn,/ʃaʁf/,Das Messer ist sehr scharf.,GERMAN
+Flügel,cánh,/flyːɡl̩/,Der Vogel breitet seine Flügel aus.,GERMAN
+schaffen,tạo ra,/ˈʃafn̩/,Er kann das schaffen.,GERMAN
+Nachbar,người hàng xóm,/ˈnaːxaːbɐ/,Mein Nachbar ist freundlich.,GERMAN
+Wasch,máy giặt rửa,/vaʃ/,Die Wasch ist in der Küche.,GERMAN
+Fledermaus,dơi con dơi,/ˈfleːdɐmaʊs/,Die Fledermaus fliegt in der Nacht.,GERMAN
+eher,hơn là/thích hơn,/ˈeːɐ/,Ich bin eher müde.,GERMAN
+Menge,số lượng đám đông,/ˈmɛŋə/,Eine große Menge Menschen war da.,GERMAN
+Mais,ngô bắp,/maɪs/,Wir essen Mais zum Abendessen.,GERMAN
+vergleichen,so sánh,/fɛɐ̯ˈɡlaɪçn̩/,Vergleichen Sie die beiden Bilder.,GERMAN
+Gedicht,bài thơ,/ɡəˈdɪçt/,Sie schreibt ein Gedicht.,GERMAN
+Schnur,dây thừng,/ʃnuːɐ/,Die Schnur ist zu kurz.,GERMAN
+Glocke,quả chuông,/ɡlɔkə/,Die Glocke läutet.,GERMAN
+abhängen,phụ thuộc,/apˈhɛŋən/,Das hängt vom Wetter ab.,GERMAN
+Fleisch,thịt,/flaɪʃ/,Ich esse gerne Fleisch.,GERMAN
+einreiben,xoa bóp thoa,/ˈaɪnˌʁaɪbn̩/,Er reibt die Creme ein.,GERMAN
+Rohr,ống dẫn,/ʁoːɐ/,Das Rohr ist verstopft.,GERMAN
+berühmt,nổi tiếng,/bəˈʁyːmt/,Berlin ist eine berühmte Stadt.,GERMAN
+Dollar,đô la Mỹ,/ˈdɔlaʁ/,Ein Dollar kostet viel.,GERMAN
+Strom,dòng điện,/ʃtʁoːm/,Der Strom ist ausgefallen.,GERMAN
+Angst,sợ hãi,/aŋst/,Er hat Angst vor dem Hund.,GERMAN
+dünn,mỏng manh,/dʏn/,Das Papier ist dünn.,GERMAN
+Dreieck,hình tam giác,/ˈdʁaɪˌʔɛk/,Das Dreieck hat drei Seiten.,GERMAN
+Eile,vội vàng,/ˈaɪlə/,Wir sind in Eile.,GERMAN
+Chef,ông chủ trưởng,/ʃɛf/,Der Chef ist im Büro.,GERMAN
+Kolonie,thuộc địa,/koloˈniː/,Die Kolonie wurde unabhängig.,GERMAN
+Uhr,đồng hồ,/uːɐ/,Wie viel Uhr ist es?,GERMAN
+Mine,mỏ hầm lậu,/miːnə/,Die Mine ist geschlossen.,GERMAN
+Krawatte,cà vạt,/kʁaˈvatə/,Er trägt eine rote Krawatte.,GERMAN
+eingeben,nhập vào,/ˈaɪnɡeːbn̩/,Bitte geben Sie das Passwort ein.,GERMAN
+Dur,thang trưởng giọng Dur,/duːɐ/,Das Stück ist in Dur geschrieben.,GERMAN
+frisch,tươi mát,/fʁɪʃ/,Das Brot ist ganz frisch.,GERMAN
+Suche,tìm kiếm,/ˈzuːxə/,Die Suche war erfolgreich.,GERMAN
+senden,gửi đi phát sóng,/ˈzɛndn̩/,Bitte senden Sie mir eine E-Mail.,GERMAN
+gelb,vàng,/ɡɛlp/,Die Banane ist gelb.,GERMAN
+Pistole,súng lục,/pɪsˈtoːlə/,Der Polizist trägt eine Pistole.,GERMAN
+erlauben,cho phép,/ɛɐ̯ˈlaʊbn̩/,Rauchen ist hier nicht erlaubt.,GERMAN
+Druck,áp lực in ấn,/dʁʊk/,Der Druck ist sehr hoch.,GERMAN
+tot,chết,/toːt/,Das Tier ist tot.,GERMAN
+Stelle,vị trí chỗ,/ˈʃtɛlə/,Das ist eine gute Stelle.,GERMAN
+Wüste,sa mạc,/ˈvyːstə/,Die Wüste ist sehr heiß.,GERMAN
+Anzug,áo vest bộ đồ,/ˈantsuːk/,Er trägt einen schwarzen Anzug.,GERMAN
+Aufzug,thang máy,/ˈaʊftsuːk/,Der Aufzug fährt nach oben.,GERMAN
+stiegen,leo lên tăng lên,/ˈʃtiːɡn̩/,Die Preise sind gestiegen.,GERMAN
+ankommen,đến nơi,/ˈankɔmən/,Wir kommen morgen an.,GERMAN
+Stamm,gốc cây chủng tộc,/ʃtam/,Der Stamm des Baumes ist dick.,GERMAN
+Spur,vết đường ray,/ʃpuːɐ/,Die Polizei fand eine Spur.,GERMAN
+Elternteil,phụ huynh một người,/ɛlˈtɛʁntaɪl/,Ein Elternteil fehlte bei der Feier.,GERMAN
+Ufer,bờ sông,/ˈuːfɐ/,Wir sitzen am Ufer des Sees.,GERMAN
+Teilung,sự chia cắt,/ˈtaɪlʊŋ/,Die Teilung des Landes war schmerzhaft.,GERMAN
+Blatt, lá tờ giấy,/blat/,Das Blatt fällt vom Baum.,GERMAN
+Substanz,chất vật chất,/zʊpˈstants/,Wasser ist eine wichtige Substanz.,GERMAN
+begünstigen,ủng hộ tạo điều kiện,/bəˈɡʏnstɪɡn̩/,Das Gesetz begünstigt die Armen.,GERMAN
+verbinden,kết nối liên kết,/fɛɐ̯ˈbɪndn̩/,Bitte verbinden Sie mich.,GERMAN
+verbringen,dành thời gian,/fɛɐ̯ˈbʁɪŋən/,Wir verbringen den Sommer am Meer.,GERMAN
+Akkord,hợp âm giao kèo,/aˈkɔʁt/,Er spielt einen Akkord auf der Gitarre.,GERMAN
+Fett,mỡ chất béo,/fɛt/,Das Fett ist im Fleisch.,GERMAN
+froh,vui vẻ,/fʁoː/,Ich bin sehr froh.,GERMAN
+Original,bản gốc,/oʁiɡiˈnaːl/,Das ist das Original.,GERMAN
+Aktie,cổ phiếu,/ˈakt͡siə/,Die Aktie ist gestiegen.,GERMAN
+Station,trạm nhà ga,/ʃtaˈt͡si̯oːn/,Die nächste Station ist dort.,GERMAN
+Papa,bố ba,/paˈpaː/,Papa kommt bald nach Hause.,GERMAN
+Brot,bánh mì,/bʁoːt/,Ich esse Brot zum Frühstück.,GERMAN
+aufladen,nạp điện sạc,/ˈaʊflaːdn̩/,Ich muss das Handy aufladen.,GERMAN
+Leiste,thanh mảnh,/ˈlaɪstə/,Die Leiste ist aus Holz.,GERMAN
+Angebot,lời mời đề nghị,/ˈaŋɡəboːt/,Das Angebot ist sehr gut.,GERMAN
+Segment,đoạn phân khúc,/zɛɡˈmɛnt/,Jedes Segment hat eine Funktion.,GERMAN
+Sklave,nô lệ,/ˈsklaːvə/,Er war kein Sklave.,GERMAN
+Ente,vịt,/ˈɛntə/,Die Ente schwimmt auf dem See.,GERMAN
+Augenblick,khoảnh khắc,/ˈaʊɡn̩ˌblɪk/,Einen Augenblick bitte!,GERMAN
+Markt,chợ thị trường,/maʁkt/,Der Markt ist heute geöffnet.,GERMAN
+Grad,độ bằng cấp,/ɡʁaːt/,Es sind zehn Grad warm.,GERMAN
+besiedeln,định cư kolonisieren,/bəˈziːdl̩n/,Die Römer besiedelten dieses Gebiet.,GERMAN
+Küken,gà con,/ˈkyːkn̩/,Das Küken folgt der Henne.,GERMAN
+liebe,yêu thương đáng yêu,/ˈliːbə/,Liebe Grüße an alle.,GERMAN
+Feind,kẻ thù,/faɪnt/,Er hat keinen Feind.,GERMAN
+antworten,trả lời,/ˈantvɔʁtn̩/,Bitte antworten Sie mir.,GERMAN
+Getränk,đồ uống,/ɡəˈtʁɛŋk/,Möchten Sie ein Getränk?,GERMAN
+auftreten,xuất hiện biểu diễn,/ˈaʊfˌtʁeːtn̩/,Das Orchester tritt heute auf.,GERMAN
+Unterstützung,sự hỗ trợ,/ˌʊntɐˈʃtʏtsʊŋ/,Vielen Dank für Ihre Unterstützung.,GERMAN
+Rede,bài phát biểu,/ˈʁeːdə/,Er hält eine Rede.,GERMAN
+Natur,thiên nhiên,/naˈtuːɐ̯/,Die Natur ist wunderschön.,GERMAN
+Dampf,hơi nước,/dampf/,Der Dampf steigt auf.,GERMAN
+Bewegung,chuyển động,/bəˈveːɡʊŋ/,Die Erde ist in ständiger Bewegung.,GERMAN
+Flüssigkeit,chất lỏng,/ˈflʏsɪçkaɪt/,Die Flüssigkeit ist warm.,GERMAN
+protokollieren,ghi chép biên bản,/pʁotokɔˈliːʁən/,Wir müssen das protokollieren.,GERMAN
+gemeint,ý nói nghĩa là,/ɡəˈmaɪnt/,Das war nicht so gemeint.,GERMAN
+Quotient,thương số,/kvoˈt͡siɛnt/,Der Quotient ist vier.,GERMAN
+Gebiss,răng giả hàm răng,/ɡəˈbɪs/,Sein Gebiss ist gesund.,GERMAN
+Schale,vỏ tách chén,/ˈʃaːlə/,Die Schale ist aus Porzellan.,GERMAN
+Hals,cổ,/hals/,Sie hat einen schönen Hals.,GERMAN
+Sauerstoff,oxy,/zaʊɐ̯ˈʃtɔf/,Menschen brauchen Sauerstoff zum Atmen.,GERMAN
+Zucker,đường,/ˈtsʊkɐ/,Der Kuchen hat zu viel Zucker.,GERMAN
+Tod,cái chết|/toːt/,Der Tod ist ein natürlicher Prozess.,GERMAN
+ziemlich,khá tương đối,/ˈtsiːmlɪç/,Das Wetter ist ziemlich gut.,GERMAN
+Geschicklichkeit,kỹ năng khéo léo,/ɡəˈʃɪklɪçkaɪt/,Die Geschicklichkeit des Handwerkers ist beeindruckend.,GERMAN
+Frauen,phụ nữ (số nhiều),/ˈfʁaʊən/,Die Frauen arbeiten hier.,GERMAN
+Saison,mùa,/zɛˈzɔ̃ː/,Die Saison ist vorbei.,GERMAN
+Lösung,giải pháp đáp án,/ˈløːzʊŋ/,Die Lösung ist einfach.,GERMAN
+Magnet,nam châm,/maɡˈneːt/,Der Magnet zieht das Metall an.,GERMAN
+Silber,bạc,/ˈzɪlbɐ/,Silber ist ein wertvolles Metall.,GERMAN
+danken,cảm ơn,/ˈdaŋkn̩/,Ich möchte Ihnen danken.,GERMAN
+Zweig,cành cây,/tsvaɪk/,Der Zweig ist gebrochen.,GERMAN
+Suffix,hậu tố,/zʊˈfɪks/,Das Suffix "-heit" bildet Substantive.,GERMAN
+insbesondere,đặc biệt là,/ɪnsbəˈzɔndəʁə/,Insbesondere Kinder mögen Süßigkeiten.,GERMAN
+Feige,quả sung,/ˈfaɪɡə/,Die Feige ist süß.,GERMAN
+ängstlich,lo lắng sợ hãi,/ˈɛŋstlɪç/,Das Kind ist ängstlich.,GERMAN
+riesig,khổng lồ,/ˈʁiːzɪç/,Das Gebäude ist riesig.,GERMAN
+Schwester,chị em gái,/ˈʃvɛstɐ/,Meine Schwester studiert Medizin.,GERMAN
+Stahl,thép|/ʃtaːl/,Der Stahl ist sehr fest.,GERMAN
+diskutieren,thảo luận,/dɪskuˈtiːʁən/,Wir müssen das Problem diskutieren.,GERMAN
+vorwärts,tiến về phía trước,/ˈfoːɐvɛʁts/,Bitte gehen Sie vorwärts.,GERMAN
+ähnlich,giống nhau,/ˈɛːnlɪç/,Die beiden Häuser sind ähnlich.,GERMAN
+Erfahrung,kinh nghiệm,/ɛɐ̯ˈfaːʁʊŋ/,Er hat viel Erfahrung.,GERMAN
+Partitur,bản nhạc điểm số,/paʁtiˈtuːɐ̯/,Die Partitur liegt auf dem Klavier.,GERMAN
+apfel,táo (quả táo),/ˈapfəl/,Der Apfel ist rot.,GERMAN
+gekauft,mua (quá khứ),/ɡəˈkaʊft/,Ich habe das Buch gekauft.,GERMAN
+geführt,dẫn dắt (quá khứ),/ɡəˈfyːʁt/,Er hat die Gruppe geführt.,GERMAN
+Tonhöhe,cao độ,/ˈtoːnˌhøːə/,Die Tonhöhe ist zu hoch.,GERMAN
+Mantel,áo choàng áo cánh,/ˈmantl̩/,Der Mantel ist aus Wolle.,GERMAN
+Masse,khối lượng,/ˈmasə/,Die Masse des Planeten ist groß.,GERMAN
+Band,băng đĩa dải,/bant/,Das Band ist zu lang.,GERMAN
+Seil,dây thừng,/zaɪl/,Das Seil ist sehr stark.,GERMAN
+Rutsch,trượt,/ʁʊtʃ/,Der Rutsch war gefährlich.,GERMAN
+gewinnen,chiến thắng,/ɡəˈvɪnən/,Wir wollen gewinnen.,GERMAN
+träumen,mơ ước,/ˈtʁɔʏmən/,Ich träume jede Nacht.,GERMAN
+Abend,tối tối,/ˈaːbn̩t/,Guten Abend!,GERMAN
+Futtermittel,thức ăn chăn nuôi,/ˈfʊtɐˌmɪtl̩/,Das Futtermittel ist teuer.,GERMAN
+Werkzeug,công cụ,/ˈvɛʁktsɔʏk/,Das Werkzeug ist im Schuppen.,GERMAN
+gesamt,tổng cộng,/ɡəˈzamt/,Die gesamte Familie war da.,GERMAN
+Geruch,mùi,/ɡəˈʁʊx/,Der Geruch ist angenehm.,GERMAN
+Tal,thung lũng|/taːl/,Das Tal ist sehr grün.,GERMAN
+doppelt,gấp đôi,/ˈdɔpl̩t/,Das kostet doppelt so viel.,GERMAN
+Sitz,chỗ ngồi ghế,/zɪts/,Der Sitz ist bequem.,GERMAN
+fortsetzen,tiếp tục,/fɔʁtˈzɛtsn̩/,Bitte setzen Sie das Gespräch fort.,GERMAN
+Block,khối tòa nhà,/blɔk/,Ein Block von Wohnungen steht dort.,GERMAN
+Hut,mũ nón,/huːt/,Der Hut ist schwarz.,GERMAN
+verkaufen,bán hàng,/fɛɐ̯ˈkaufən/,Wir verkaufen Äpfel.,GERMAN
+Erfolg,thành công,/ɛɐ̯ˈfɔlk/,Das war ein großer Erfolg.,GERMAN
+Firma,công ty,/ˈfɪʁma/,Die Firma ist sehr groß.,GERMAN
+subtrahieren,trừ đi,/zʊptʁaˈhiːʁən/,Subtrahieren Sie drei von zehn.,GERMAN
+Veranstaltung,sự kiện,/fɛɐ̯ˈanʃtaltʊŋ/,Die Veranstaltung beginnt um acht.,GERMAN
+schwimmen,bơi lội,/ˈʃvɪmən/,Wir schwimmen im See.,GERMAN
+Begriff,khái niệm thuật ngữ,/bəˈɡʁɪf/,Das ist ein wichtiger Begriff.,GERMAN
+Gegenteil,điều ngược lại,/ˈɡeːɡn̩taɪl/,Das Gegenteil von gut ist schlecht.,GERMAN
+Frau,vợ,/fʁaʊ/,Seine Frau ist Lehrerin.,GERMAN
+Schuh,giày dép,/ʃuː/,Die Schuhe sind neu.,GERMAN
+Schulter,vai,/ˈʃʊltɐ/,Er hat eine schwere Last auf der Schulter.,GERMAN
+Verbreitung,sự phổ biến lan truyền,/fɛɐ̯ˈbʁaɪtʊŋ/,Die Verbreitung des Virus war schnell.,GERMAN
+arrangieren,sắp xếp thu xếp,/aʁɑ̃ˈʒiːʁən/,Wir müssen das Meeting arrangieren.,GERMAN
+Lager,kho trại,/ˈlaːɡɐ/,Das Lager ist voll.,GERMAN
+erfinden,phát minh,/ɛɐ̯ˈfɪndn̩/,Wer hat das Telefon erfunden?,GERMAN
+Baumwolle,bông vải,/ˈbaʊmvɔlə/,Die Baumwolle kommt aus Ägypten.,GERMAN
+geboren,sinh ra,/ɡəˈboːʁən/,Ich bin in Berlin geboren.,GERMAN
+bestimmen,xác định quyết định,/bəˈʃtɪmən/,Das bestimmt die Zukunft.,GERMAN
+Quart,lít Anh,/kvɔʁt/,Ein Quart Milch bitte.,GERMAN
+neun,chín,/nɔʏn/,Die Zahl ist neun.,GERMAN
+Lastwagen,xe tải,/ˈlastvaːɡn̩/,Der Lastwagen fährt auf der Autobahn.,GERMAN
+Lärm,tiếng ồn|/laʁm/,Der Lärm war unerträglich.,GERMAN
+Chance,cơ hội,/ˈʃɑ̃ːsə/,Du hast eine Chance.,GERMAN
+sammeln,thu thập sưu tầm,/ˈzaml̩n/,Kinder sammeln gerne Briefmarken.,GERMAN
+Geschäft,cửa hàng công việc,/ɡəˈʃɛft/,Das Geschäft ist geschlossen.,GERMAN
+Stretch,co giãn kéo căng,/stʁɛtʃ/,Das Material hat guten Stretch.,GERMAN
+werfen,ném,/ˈvɛʁfn̩/,Er wirft den Ball.,GERMAN
+Glanz,ánh sáng lấp lánh,/ɡlants/,Der Glanz der Sonne ist schön.,GERMAN
+Immobilien,bất động sản,/ɪmobiliˈɛn/,Die Immobilien sind teuer.,GERMAN
+Spalte,cột khe hở,/ˈʃpaltə/,Die Spalte in der Mauer ist groß.,GERMAN
+Molekül,phân tử,/moleˈkyːl/,Ein Molekül besteht aus Atomen.,GERMAN
+wählen,chọn lựa bầu cử,/ˈvɛːlən/,Bitte wählen Sie eine Nummer.,GERMAN
+falsch,sai nhầm,/falʃ/,Das ist falsch.,GERMAN
+grau,xám|/ɡʁaʊ/,Der Himmel ist grau.,GERMAN
+Wiederholung,sự lặp lại nhắc lại,/viːdɐˈhoːlʊŋ/,Die Wiederholung ist langweilig.,GERMAN
+erfordern,đòi hỏi,/ɛɐ̯ˈfɔʁdɐn/,Das erfordert viel Geduld.,GERMAN
+breit,rộng|/bʁaɪt/,Der Fluss ist sehr breit.,GERMAN
+vorbereiten,chuẩn bị,/foːɐ̯bəˈʁaɪtn̩/,Wir bereiten das Essen vor.,GERMAN
+Salz,muối|/zalts/,Das Essen braucht mehr Salz.,GERMAN
+Nase,mũi,/ˈnaːzə/,Die Nase ist kalt.,GERMAN
+mehreren,một số nhiều,/ˈmeːʁən/,Es gibt mehrere Möglichkeiten.,GERMAN
+Zorn,sự tức giận|/tsɔʁn/,Sein Zorn war groß.,GERMAN
+Anspruch,quyền lợi yêu cầu,/ˈanʃpʁʊx/,Das ist mein gutes Recht.,GERMAN
+Kontinent,lục địa châu lục,/kɔntiˈnɛnt/,Europa ist ein Kontinent.,GERMAN

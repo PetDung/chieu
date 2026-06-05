@@ -1,0 +1,1487 @@
+{
+  "words": [
+    {
+      "id": "sample-1",
+      "word": "abandon",
+      "meaning": "từ bỏ, từ ghét, bỏ rơi",
+      "phonetic": "/əˈbændən/",
+      "example": "They had to abandon their car in the snow.",
+      "tags": [
+        "TOEFL"
+      ],
+      "createdAt": 1700000000000,
+      "correctCount": 0,
+      "wrongCount": 2,
+      "lastPracticed": 1779360308849
+    },
+    {
+      "id": "sample-2",
+      "word": "benevolent",
+      "meaning": "nhân từ, từ thiện",
+      "phonetic": "/bəˈnevələnt/",
+      "example": "The benevolent donor gave millions to charity.",
+      "tags": [
+        "GRE"
+      ],
+      "createdAt": 1700000001000,
+      "correctCount": 0,
+      "wrongCount": 4,
+      "lastPracticed": 1779361181872
+    },
+    {
+      "id": "sample-3",
+      "word": "ephemeral",
+      "meaning": "tồn tại trong thời gian ngắn, phù du",
+      "phonetic": "/ɪˈfemərəl/",
+      "example": "Fame can be ephemeral in the modern world.",
+      "tags": [
+        "GRE"
+      ],
+      "createdAt": 1700000002000,
+      "correctCount": 0,
+      "wrongCount": 2,
+      "lastPracticed": 1779360303353
+    },
+    {
+      "id": "sample-4",
+      "word": "meticulous",
+      "meaning": "cẩn thận tỉ mỉ, chu đáo",
+      "phonetic": "/məˈtɪkjələs/",
+      "example": "She is meticulous about keeping records.",
+      "tags": [
+        "IELTS"
+      ],
+      "createdAt": 1700000003000,
+      "correctCount": 0,
+      "wrongCount": 1,
+      "lastPracticed": 1779360300359
+    },
+    {
+      "id": "sample-5",
+      "word": "ubiquitous",
+      "meaning": "có mặt khắp nơi, phổ biến",
+      "phonetic": "/juːˈbɪkwɪtəs/",
+      "example": "Smartphones have become ubiquitous in daily life.",
+      "tags": [
+        "TOEFL"
+      ],
+      "createdAt": 1700000004000,
+      "correctCount": 0,
+      "wrongCount": 1,
+      "lastPracticed": 1779360207966
+    },
+    {
+      "word": "candid",
+      "meaning": "tỏ ý thẳng thắn chân thành",
+      "phonetic": "/ˈkændɪd/",
+      "example": "She gave a candid interview about her struggles.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "afdd0eca-8e9e-4bb8-a779-1aeb061c0d13",
+      "createdAt": 1779360997641,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "diligent",
+      "meaning": "chăm chỉ siêng năng",
+      "phonetic": "/ˈdɪlɪdʒənt/",
+      "example": "He is diligent about finishing his assignments on time.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "01a38a24-1b94-4323-9293-0e6e620e77e1",
+      "createdAt": 1779360997641,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "eloquent",
+      "meaning": "hùng biện lưu loát",
+      "phonetic": "/ˈeləkwənt/",
+      "example": "She delivered an eloquent speech at the conference.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "9428f388-eb9b-48ac-9232-ea8e6afc6061",
+      "createdAt": 1779360997641,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "feasible",
+      "meaning": "kháả thi thực hiện được",
+      "phonetic": "/ˈfiːzəbl/",
+      "example": "The plan seems feasible with our current budget.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "2e286e63-cb05-47e7-a043-a06fce527cd9",
+      "createdAt": 1779360997641,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "gratitude",
+      "meaning": "lòng biết ơn",
+      "phonetic": "/ˈɡrætɪtjuːd/",
+      "example": "She expressed her gratitude for their support.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "907638d9-1705-4a5d-9b72-b9eeb3e1ad53",
+      "createdAt": 1779360997641,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "humble",
+      "meaning": "khiêm nhường giản dị",
+      "phonetic": "/ˈhʌmbl/",
+      "example": "Despite his success he remained humble.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "61760ce1-35c0-4e2f-a7e3-d976c091f00b",
+      "createdAt": 1779360997641,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "initiative",
+      "meaning": "sáng kiến khởi đầu",
+      "phonetic": "/ɪˈnɪʃətɪv/",
+      "example": "She took the initiative to organize the event.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "99277189-12db-49ad-9c53-a298ada6105e",
+      "createdAt": 1779360997641,
+      "correctCount": 0,
+      "wrongCount": 2,
+      "lastPracticed": 1780653090701
+    },
+    {
+      "word": "justified",
+      "meaning": "được chứng minh là đúng",
+      "phonetic": "/ˈdʒʌstɪfaɪd/",
+      "example": "His concerns were fully justified.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "ec95be2c-6dde-492e-9aa3-ff09ccd6cb7a",
+      "createdAt": 1779360997641,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "keen",
+      "meaning": "hăng hái nhiệt tình",
+      "phonetic": "/kiːn/",
+      "example": "She is keen to learn new programming languages.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "a74fa582-2b74-46ec-bf10-b37150269aaf",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "lucid",
+      "meaning": "rõ ràng dễ hiểu",
+      "phonetic": "/ˈluːsɪd/",
+      "example": "The professor gave a lucid explanation of the theory.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "6b9c16fa-5c5b-4909-aab0-a5e2835d9826",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "novel",
+      "meaning": "mới lạ độc đáo",
+      "phonetic": "/ˈnɒvəl/",
+      "example": "This is a novel approach to solving the problem.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "de5766cc-184a-472c-9fa4-b2e5ab73ee79",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "obsolete",
+      "meaning": "lỗi thời không còn dùng",
+      "phonetic": "/ˈɒbsəliːt/",
+      "example": "Typewriters have become obsolete in most offices.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "f012f2da-dcef-42b0-8caa-ec96bd24ee0c",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "paradigm",
+      "meaning": "khuôn mẫu mô hình",
+      "phonetic": "/ˈpærədaɪm/",
+      "example": "This represents a new paradigm in scientific thinking.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "2fcdc5fa-bdc2-4cbb-a3da-ec33dd6383ce",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "quota",
+      "meaning": "hạn ngạch phần chia",
+      "phonetic": "/ˈkwəʊtə/",
+      "example": "Each department has a sales quota for the quarter.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "0391b56c-9bcb-4c46-9350-99a3ddfe6490",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "robust",
+      "meaning": "vững chắc mạnh mẽ",
+      "phonetic": "/rəʊˈbʌst/",
+      "example": "The economy remains robust despite global challenges.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "27c303f3-b9db-43ba-91e6-4c1627d56019",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "scrutinize",
+      "meaning": "xem xét kỹ lưỡng",
+      "phonetic": "/ˈskruːtənaɪz/",
+      "example": "Analysts scrutinize the financial reports carefully.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "0a488988-a810-4d34-9f9b-5576c915bbe2",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "tenacious",
+      "meaning": "kiên trì bền bỉ",
+      "phonetic": "/təˈneɪʃəs/",
+      "example": "Her tenacious attitude helped her win the case.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "df6a27a5-3edb-4509-a7a4-3c7ad4efc544",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "utilize",
+      "meaning": "sử dụng tận dụng",
+      "phonetic": "/ˈjuːtəlaɪz/",
+      "example": "We can utilize this data to improve our strategy.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "bd68cd15-3920-4111-bc19-6d0835abed79",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "id": "c78e89e2-c7b9-4a7f-927b-31b3951fc94d",
+      "createdAt": 1779360997642
+    },
+    {
+      "word": "witness",
+      "meaning": "chứng kiến nhân chứng",
+      "phonetic": "/ˈwɪtnəs/",
+      "example": "She witnessed the accident from her office window.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "2bd83d44-c5ef-457f-9187-7bbe3a39fa08",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "zealous",
+      "meaning": "nhiệt huyết炽热",
+      "phonetic": "/ˈzeləs/",
+      "example": "He is a zealous advocate for environmental protection.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "c74b9a57-6525-4d15-86a7-3b025c63636b",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "ambiguous",
+      "meaning": "mơ hồ không rõ ràng",
+      "phonetic": "/æmˈbɪɡjuəs/",
+      "example": "The contract contains several ambiguous clauses.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "3f3cf9de-be79-4bc7-840b-1fc01eeee3cb",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "bias",
+      "meaning": "thiên kiến sự thiên vị",
+      "phonetic": "/ˈbaɪəs/",
+      "example": "The study was criticized for its cultural bias.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "abd142dd-f8e4-4bce-9007-fad17c44647d",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "crucial",
+      "meaning": "cực kỳ quan trọng",
+      "phonetic": "/ˈkruːʃəl/",
+      "example": "Education is crucial for economic development.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "5a060e3c-4f13-4c0c-b3fd-085f6ac630c6",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 1,
+      "lastPracticed": 1779361400005
+    },
+    {
+      "word": "deter",
+      "meaning": "ngăn cản răn đe",
+      "phonetic": "/dɪˈtɜː/",
+      "example": "The harsh penalties did not deter criminals.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "a26f947c-ecd9-4db6-8d0f-a29cfd760a37",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "eloquence",
+      "meaning": "tài hùng biện",
+      "phonetic": "/ˈeləkwəns/",
+      "example": "His eloquence impressed everyone in the room.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "7593176e-3715-474f-860f-3ee933ec08e3",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "flourish",
+      "meaning": "phát triển thịnh vượng",
+      "phonetic": "/ˈflʌrɪʃ/",
+      "example": "Small businesses continue to flourish in the city.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "be9aabe3-2d25-43cc-8252-66743940416e",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "genre",
+      "meaning": "thể loại văn học nghệ thuật",
+      "phonetic": "/ˈʒɒnrə/",
+      "example": "This novel belongs to the mystery genre.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "d0f696c8-429b-467b-8122-68fdeec3d1b8",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 1,
+      "lastPracticed": 1780653094672
+    },
+    {
+      "word": "hypothesis",
+      "meaning": "giả thuyết",
+      "phonetic": "/haɪˈpɒθəsɪs/",
+      "example": "The experiment was designed to test the hypothesis.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "96385e6e-f127-4500-9b93-2c7ffeb334d2",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "immune",
+      "meaning": "miễn dịch không bị ảnh hưởng",
+      "phonetic": "/ɪˈmjuːn/",
+      "example": "The president is immune to public criticism.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "5dbc289d-57f9-4f76-95e5-ceb19878f731",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "juxtapose",
+      "meaning": "đặt cạnh nhau đối chiếu",
+      "phonetic": "/ˈdʒʌkstəpəʊz/",
+      "example": "The artist juxtaposes old and new in her work.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "7863b7c3-8efe-404d-9cca-663846605b7b",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "kinetic",
+      "meaning": "năng lượng chuyển động",
+      "phonetic": "/kɪˈnetɪk/",
+      "example": "Kinetic energy increases with speed.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "559658c1-fe05-40a1-aa3e-8cfac2281fd4",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "legacy",
+      "meaning": "di sản gìn giữ",
+      "phonetic": "/ˈleɡəsi/",
+      "example": "Her legacy continues to inspire future generations.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "61a220e7-0b75-4614-bba4-39fe7550fcda",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "migrate",
+      "meaning": "di cư di chuyển",
+      "phonetic": "/maɪˈɡreɪt/",
+      "example": "Many birds migrate south during winter.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "5bda85e8-203f-47db-9e37-4f23301971d7",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "id": "10670345-02ab-46bf-9c1d-a26d6ea090cd",
+      "createdAt": 1779360997642,
+      "correctCount": 1
+    },
+    {
+      "word": "orthodox",
+      "meaning": "chính thống truyền thống",
+      "phonetic": "/ˈɔːθədɒks/",
+      "example": "His views are considered quite orthodox.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "91c0c7c3-2658-4c58-b6c3-b3033011877c",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "prolong",
+      "meaning": "kéo dài gia hạn",
+      "phonetic": "/prəˈlɒŋ/",
+      "example": "The treatment can prolong the patient's life.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "d87b7c9b-4069-4d23-9790-d751dcf6c857",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "quintessential",
+      "meaning": "tinh hoa điển hình",
+      "phonetic": "/ˌkwɪntɪˈsenʃəl/",
+      "example": "Paris is the quintessential romantic city.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "bb1eb668-b217-41a5-8a76-48e0f0b78cff",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "reluctant",
+      "meaning": "do dự miễn cưỡng",
+      "phonetic": "/rɪˈlʌktənt/",
+      "example": "He was reluctant to share his personal views.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "1703fa6d-a322-4df1-9538-ea7d034e1e4a",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "sustainable",
+      "meaning": "thân thiện với môi trường",
+      "phonetic": "/səˈsteɪnəbl/",
+      "example": "We need a more sustainable approach.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "18849993-113e-4f5c-a1d3-f1e6b323164e",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "transcend",
+      "meaning": "vượt qua vượt lên",
+      "phonetic": "/trænˈsend/",
+      "example": "Her work transcends cultural boundaries.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "bad81699-5cd7-444d-a6bc-a1e219455d52",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "id": "77649379-32e0-48ce-a00a-94523b725683",
+      "createdAt": 1779360997642
+    },
+    {
+      "word": "viable",
+      "meaning": "khả thi thực tế",
+      "phonetic": "/ˈvaɪəbl/",
+      "example": "There is no viable alternative to fossil fuels.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "5507fb84-65f2-4217-bbe5-14b0ecf9e543",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "yield",
+      "meaning": "lợi tức cho ra",
+      "phonetic": "/jiːld/",
+      "example": "The investment yields a return of 8 percent.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "31d41cc8-ab7f-41b5-8ea6-eaa418fa4a5b",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "adverse",
+      "meaning": "bất lợi xấu đi",
+      "phonetic": "/ˈædvɜːs/",
+      "example": "Adverse weather conditions delayed the flight.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "28aed320-c8e3-481a-9b5f-33e8589701af",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "brevity",
+      "meaning": "ngắn gọn súc tích",
+      "phonetic": "/ˈbrevəti/",
+      "example": "The brevity of his speech was appreciated by all.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "b4684830-3fb4-4e8d-b1cb-cbc3150df9b2",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "cognitive",
+      "meaning": "nhận thức liên quan đến tư duy",
+      "phonetic": "/ˈkɒɡnətɪv/",
+      "example": "Cognitive abilities develop rapidly in childhood.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "3508a283-97c7-4d50-817c-d1a472d11b5e",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "devise",
+      "meaning": "nghĩ ra thiết kế",
+      "phonetic": "/dɪˈvaɪz/",
+      "example": "Engineers devised a new system for waste management.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "bd49d783-a28b-4bd7-ae88-de3573a6a7c7",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "frivolous",
+      "meaning": "vô nghĩa nhẹ nhõm",
+      "phonetic": "/ˈfrɪvələs/",
+      "example": "They filed a frivolous lawsuit against the company.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "21bbad69-af63-42eb-964c-ed04c2941488",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "gregarious",
+      "meaning": "thân thiện hòa đồng",
+      "phonetic": "/ɡrɪˈɡeəriəs/",
+      "example": "She has a gregarious personality that draws people in.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "484a776d-daf3-4448-b50b-00511ea257e1",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "harbor",
+      "meaning": "neo đậu che giấu",
+      "phonetic": "/ˈhɑːbə/",
+      "example": "The suspect harbored a grudge against the victim.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "c679f750-4293-4a9e-a26d-4151b7448671",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "implicit",
+      "meaning": "ngụ ý ngầm hiểu",
+      "phonetic": "/ɪmˈplɪsɪt/",
+      "example": "There was an implicit agreement between the two sides.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "349ce422-14fa-4810-917c-a234d86c2f24",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "juxtaposition",
+      "meaning": "sự đặt cạnh nhau",
+      "phonetic": "/ˌdʒʌkstəpəˈzɪʃən/",
+      "example": "The juxtaposition of light and shadow creates drama.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "3ea5be33-0f84-4666-99b8-d6281ae5837a",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "kinesthetic",
+      "meaning": "thuộc về vận động cơ thể",
+      "phonetic": "/ˌkɪnɪsˈθetɪk/",
+      "example": "She learns best through kinesthetic activities.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "900a9b85-8916-4ba0-b539-f283167b5be9",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "latitude",
+      "meaning": "tính linh hoạt vĩ độ",
+      "phonetic": "/ˈlætɪtjuːd/",
+      "example": "The job allows some latitude in decision-making.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "e14b7797-1f87-46ad-a496-2d49288fc7e2",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "mitigate",
+      "meaning": "làm dịu giảm nhẹ",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "example": "Trees help mitigate the effects of climate change.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "e6c77636-2b3c-4283-a8ce-74b65814932c",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "nurture",
+      "meaning": "nuôi dưỡng phát triển",
+      "phonetic": "/ˈnɜːtʃə/",
+      "example": "Parents nurture their children's talents.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "fa985a73-3690-4ec0-8fa8-2b077405ddf4",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "pragmatic",
+      "meaning": "thực tế thiết thực",
+      "phonetic": "/præɡˈmætɪk/",
+      "example": "She took a pragmatic approach to solving the problem.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "eedd36e7-a93f-465f-b2bf-8d233f2b1162",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "quandary",
+      "meaning": "tình huống khó xử",
+      "phonetic": "/ˈkwɒndəri/",
+      "example": "I was in a quandary about which job to accept.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "f55efb46-5376-48f8-90bb-e0b142586d4d",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "reconcile",
+      "meaning": "hòa giải làm hòa",
+      "phonetic": "/ˈrekənsaɪl/",
+      "example": "It took years to reconcile with his past.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "f7ddcff3-117a-4d56-9153-be1446f826ab",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "sự xem xét kỹ lưỡng",
+      "phonetic": "/ˈskruːtɪni/",
+      "example": "The politician faced intense public scrutiny.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "6870a6fa-93de-4dd5-a2aa-59c262beed07",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "tangible",
+      "meaning": "có thể chạm vào cụ thể",
+      "phonetic": "/ˈtændʒɪbl/",
+      "example": "There is no tangible evidence of fraud.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "387dab12-ad25-46ae-9415-202a20e74092",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "underlying",
+      "meaning": "cơ bản nằm bên dưới",
+      "phonetic": "/ˌʌndəˈlaɪɪŋ/",
+      "example": "The underlying cause of the problem is poverty.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "d9ddfb1b-adcb-49cd-b8a6-180c526fe957",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "vague",
+      "meaning": "mơ hồ không rõ ràng",
+      "phonetic": "/veɪɡ/",
+      "example": "His explanation was vague and unconvincing.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "d8582ca0-beaa-42e6-92f6-71f5474120f2",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "wary",
+      "meaning": "cẩn thận e ngại",
+      "phonetic": "/ˈweəri/",
+      "example": "Be wary of offers that seem too good to be true.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "2020b8a4-c7e0-4d1b-b0d9-030d614a5dab",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "acquaintance",
+      "meaning": "người quen biết",
+      "phonetic": "/əˈkweɪntəns/",
+      "example": "She is an acquaintance from my gym.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "ffa31846-9d6b-41fe-b7ee-3f231bd1b70f",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "breach",
+      "meaning": "vi phạm phá vỡ",
+      "phonetic": "/briːtʃ/",
+      "example": "The company was fined for breach of contract.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "8a6c7b1e-ecf3-4b5a-bb1c-7735d948d442",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 1,
+      "lastPracticed": 1780653105047
+    },
+    {
+      "word": "compensate",
+      "meaning": "bù đắp đền bù",
+      "phonetic": "/ˈkɒmpenseɪt/",
+      "example": "No money can compensate for the loss of a child.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "dcb38e03-6ebe-46d6-812a-2ab442225576",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "differentiate",
+      "meaning": "phân biệt khác nhau",
+      "phonetic": "/ˌdɪfəˈrenʃieɪt/",
+      "example": "It is hard to differentiate between the two brands.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "11108a17-1e23-48f9-90fc-167434463b6d",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "endeavor",
+      "meaning": "nỗ lực cố gắng",
+      "phonetic": "/ɪnˈdevə/",
+      "example": "Their endeavor to reach the summit took months.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "d5871d1a-610a-42f7-bb5b-2b7715c23049",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "flagrant",
+      "meaning": "rõ ràng trắng trợn",
+      "phonetic": "/ˈfleɪɡrənt/",
+      "example": "It was a flagrant violation of the rules.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "3ae98897-4fb3-4077-9d31-cefcfd5a29c7",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "homogeneous",
+      "meaning": "đồng nhất thuần nhất",
+      "phonetic": "/ˌhɒməˈdʒiːniəs/",
+      "example": "The population is fairly homogeneous.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "8326ac27-d54f-438c-9464-b6db249975fc",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "id": "f4d8e2c3-6af1-4bb5-a9de-dac9960202f7",
+      "createdAt": 1779360997642
+    },
+    {
+      "word": "jurisdiction",
+      "meaning": "thẩm quyền tài phán",
+      "phonetic": "/ˌdʒʊərɪsˈdɪkʃən/",
+      "example": "The case falls under federal jurisdiction.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "2b7e6339-57cd-43f5-9e75-196231ecdd48",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "landmark",
+      "meaning": "sự kiện quan trọng mốc",
+      "phonetic": "/ˈlændmɑːk/",
+      "example": "The case set a landmark precedent.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "34fbfeb6-d547-41b2-aeda-3053512280c0",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "momentum",
+      "meaning": "đà động lượng",
+      "phonetic": "/məˈmentəm/",
+      "example": "The movement is gaining momentum.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "9f15ae61-d33f-4880-b7c1-56cc947e6374",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "nuance",
+      "meaning": "sắc thái tinh tế",
+      "phonetic": "/ˈnjuːɑːns/",
+      "example": "There are subtle nuances in the translation.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "5e82d0dd-d536-4609-b5ef-f09cabfb4113",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "onslaught",
+      "meaning": "cuộc tấn công dữ dội",
+      "phonetic": "/ˈɒnslɔːt/",
+      "example": "The company faced an onslaught of criticism.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "e18890e2-538b-4456-85cc-054026836d09",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "perpetual",
+      "meaning": "vĩnh viễn liên tục",
+      "phonetic": "/pəˈpetʃuəl/",
+      "example": "She lived in a state of perpetual anxiety.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "b8d731cc-c9e4-4285-9385-0dd0f91526a7",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "reciprocal",
+      "meaning": "đáp lại qua lại",
+      "phonetic": "/rɪˈsɪprəkəl/",
+      "example": "The two countries have a reciprocal trade agreement.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "c8964707-f8b1-46ec-9e64-6169b0394eee",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "substantiate",
+      "meaning": "chứng minh cụ thể",
+      "phonetic": "/səbˈstænʃieɪt/",
+      "example": "Can you substantiate your claims with evidence?",
+      "tags": [
+        "GRE"
+      ],
+      "id": "d1709380-0097-4c3a-94b5-6abe2063c52e",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "theoretical",
+      "meaning": "lý thuyết thuần túy",
+      "phonetic": "/ˌθɪəˈretɪkəl/",
+      "example": "The theoretical model needs practical testing.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "6a781a2d-4915-455f-ab7b-f5d5f520a59c",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "unanimously",
+      "meaning": "nhất trí",
+      "phonetic": "/juːˈnænɪməsli/",
+      "example": "The resolution was passed unanimously.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "f176558c-a565-4bf1-bda8-f9f01252f15a",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "verbatim",
+      "meaning": "từng chữ nguyên văn",
+      "phonetic": "/vɜːˈbeɪtɪm/",
+      "example": "She repeated his remarks verbatim.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "709c59ba-b5e0-47f5-9a49-8c02e99f4f8d",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "widespread",
+      "meaning": "phổ biến rộng rãi",
+      "phonetic": "/ˈwaɪdspred/",
+      "example": "The problem is more widespread than we thought.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "bcca6dbe-38e0-48cf-bac2-6d889b985c9f",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "affluent",
+      "meaning": "giàu có thịnh vượng",
+      "phonetic": "/ˈæfluənt/",
+      "example": "Affluent neighborhoods have better schools.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "70997038-4de0-4839-8301-16679da5f159",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "catalyst",
+      "meaning": "cataly chất xúc tác",
+      "phonetic": "/ˈkætəlɪst/",
+      "example": "Technology was a catalyst for social change.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "c028b5dc-9938-40e6-b585-4b71fce98e3c",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "deliberate",
+      "meaning": "cố ý thận trọng",
+      "phonetic": "/dɪˈlɪbərət/",
+      "example": "It was a deliberate act of kindness.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "153ddd7c-3ae1-4905-9422-e9ccf6cb85c7",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "empirical",
+      "meaning": "dựa trên kinh nghiệm thực tế",
+      "phonetic": "/ɪmˈpɪrɪkəl/",
+      "example": "There is no empirical evidence to support this claim.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "92e5b2c1-1f51-4f27-9489-d6487d78ecda",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "feasibility",
+      "meaning": "tính khả thi",
+      "phonetic": "/ˌfiːzəˈbɪləti/",
+      "example": "A feasibility study was conducted before construction.",
+      "tags": [
+        "TOEFL"
+      ],
+      "id": "9c854275-c092-446a-8852-00724b7a0ee8",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "gratuitous",
+      "meaning": "không cần thiết miễn phí",
+      "phonetic": "/ɡrəˈtjuːɪtəs/",
+      "example": "The film contained gratuitous violence.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "4349f406-a1c1-4d7c-9e72-6b97a822b76c",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "illicit",
+      "meaning": "bất hợp pháp",
+      "phonetic": "/ɪˈlɪsɪt/",
+      "example": "Illicit drugs were found in his car.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "f40734e3-dd27-4f24-9ec3-832da54ac74f",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "justification",
+      "meaning": "sự biện minh chính đáng",
+      "phonetic": "/ˌdʒʌstɪfɪˈkeɪʃən/",
+      "example": "There is no justification for violence.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "9f81cf37-ea10-4bed-800c-158ab0a49af3",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "kindle",
+      "meaning": "đốt cháy khơi dậy",
+      "phonetic": "/ˈkɪndl/",
+      "example": "The book kindled her interest in history.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "39f7f23e-6945-4c7e-8216-809b34fbaf14",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "lateral",
+      "meaning": "ngang bên cạnh",
+      "phonetic": "/ˈlætərəl/",
+      "example": "The company pursued a lateral move in her career.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "d7d8d5ec-9ae0-4a3f-813c-eb57ffe20834",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "marginal",
+      "meaning": "biên cạnh không quan trọng",
+      "phonetic": "/ˈmɑːdʒɪnəl/",
+      "example": "The difference is only marginal.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "2abd30f9-8cff-483f-a04e-8e6ddd7dc2b1",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "nascent",
+      "meaning": "đang hình thành mới nổi",
+      "phonetic": "/ˈneɪsənt/",
+      "example": "The nascent technology shows great promise.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "1d93a091-e966-4ad2-b6c4-10f5e64cdfc9",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "occupy",
+      "meaning": "chiếm giữ chiếm đoạt",
+      "phonetic": "/ˈɒkjupaɪ/",
+      "example": "The soldiers occupied the building overnight.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "ede84a5f-2ec0-46d5-8743-0ebf9b808fec",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "profound",
+      "meaning": "sâu sắc to lớn",
+      "phonetic": "/prəˈfaʊnd/",
+      "example": "The book had a profound impact on me.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "a00c2bfa-2025-4ea1-abbc-ab58fede5a03",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "querulous",
+      "meaning": "hay phàn nàn than phiền",
+      "phonetic": "/ˈkwerələs/",
+      "example": "His querulous tone annoyed everyone in the meeting.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "3c38ac58-cedd-4d80-b092-ab6617516c54",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "reciprocate",
+      "meaning": "đáp lại lẫn nhau",
+      "phonetic": "/rɪˈsɪprəkeɪt/",
+      "example": "She hoped he would reciprocate her feelings.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "fc61d3ea-bd2b-4377-a5fb-4db3c7a8f5d4",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "salient",
+      "meaning": "nổi bật quan trọng nhất",
+      "phonetic": "/ˈseɪliənt/",
+      "example": "The salient points of the report were highlighted.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "f24a5980-b840-4027-a111-4549975ab092",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "tenure",
+      "meaning": "thời gian giữ chức nhiệm kỳ",
+      "phonetic": "/ˈtenjə/",
+      "example": "Her tenure as CEO lasted five years.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "586e6bb7-c261-4b30-afcd-9c96217ba6b6",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "undermine",
+      "meaning": "xói mòn phá hoại ngầm",
+      "phonetic": "/ˌʌndəˈmaɪn/",
+      "example": "Gossip can undermine a person's reputation.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "1569dde1-d995-4189-928d-eae42a983f60",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "versatile",
+      "meaning": "đa năng linh hoạt",
+      "phonetic": "/vɜːˈsaɪtaɪl/",
+      "example": "She is a versatile actress who can play many roles.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "200af766-0305-4bb7-b244-09e63f86a0d8",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "wane",
+      "meaning": "giảm dần suy yếu",
+      "phonetic": "/weɪn/",
+      "example": "The moon is waning this week.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "1df6b5fc-fcb8-4708-b42b-b726a51fc9be",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "apprehensive",
+      "meaning": "lo lắng e ngại",
+      "phonetic": "/ˌæprɪˈhensɪv/",
+      "example": "She was apprehensive about the job interview.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "f5364a9f-899b-44cc-bb88-22ea98b2cc41",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "byproduct",
+      "meaning": "sản phẩm phụ/không chủ ý",
+      "phonetic": "/ˈbaɪˌprɒdʌkt/",
+      "example": "Jealousy is often a byproduct of insecurity.",
+      "tags": [
+        "IELTS"
+      ],
+      "id": "819efd69-18f2-47d2-976b-9b1a0d8c3960",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "concur",
+      "meaning": "đồng ý nhất trí",
+      "phonetic": "/kənˈkɜː/",
+      "example": "I concur with the previous speaker.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "b531b627-1a8c-436b-abdf-ed554ab44af7",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "deleterious",
+      "meaning": "gây hại có hại",
+      "phonetic": "/ˌdelɪˈtɪəriəs/",
+      "example": "Smoking has deleterious effects on health.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "dc22b3c2-6311-40aa-a93e-90d12ffd8c3c",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 0
+    },
+    {
+      "word": "endemic",
+      "meaning": "bệnh đặc hữu phổ biến tại địa phương",
+      "phonetic": "/enˈdemɪk/",
+      "example": "Corruption is endemic in the government.",
+      "tags": [
+        "GRE"
+      ],
+      "id": "f22befef-ff1e-40d6-b30f-5b7f2f65e78b",
+      "createdAt": 1779360997642,
+      "correctCount": 0,
+      "wrongCount": 1,
+      "lastPracticed": 1779361175657
+    }
+  ]
+}

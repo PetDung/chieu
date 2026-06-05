@@ -1,0 +1,13 @@
+services:
+  tuvung_app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      NODE_ENV: development
+    command: npm run dev
+    networks:
+      - tiktok_net

@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Dependency directories
+node_modules/
+.next/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+build/
+
+# Generated vocabulary batches
+vocab-german-batch*.csv
